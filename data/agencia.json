@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T12:08:42+00:00",
+ "gerado_em": "2026-12-07T16:08:30+00:00",
  "inicio": "2026-10-15T22:54:07+00:00",
  "temporada": 2,
  "cemiterio": [],
@@ -1077,13 +1077,7 @@
      "aberta_em": "2026-12-04T00:09:30+00:00"
     }
    ],
-   "eventos": [
-    {
-     "quando": "2026-12-04T21:10:24",
-     "acao": "FECHOU",
-     "detalhe": "[rompimento_1] WIFUSDT 44.7 WIF @ ~0.1156 â€” stop atingido (0.12) | P&L -1.36 USDT | orderId 54622"
-    }
-   ],
+   "eventos": [],
    "ranking": 19
   },
   {
@@ -2926,7 +2920,7 @@
   }
  ],
  "aprendizado": {
-  "gerado_em": "2026-12-07T12:08:43+00:00",
+  "gerado_em": "2026-12-07T16:08:30+00:00",
   "politica": {
    "modo": "observar_e_diagnosticar",
    "mudancas_de_regras_aplicadas": 0,
@@ -2957,22 +2951,22 @@
    }
   },
   "pos_saida": {
-   "trades_rastreados": 773,
-   "avaliacoes": 2190,
+   "trades_rastreados": 774,
+   "avaliacoes": 2198,
    "por_horizonte": [
     {
      "horizonte_barras": 1,
-     "avaliacoes": 773,
-     "mediana_retorno_desde_saida_pct": 0.241,
-     "pct_acima_saida": 56.27,
-     "pct_recuperou_entrada": 35.45
+     "avaliacoes": 774,
+     "mediana_retorno_desde_saida_pct": 0.2382,
+     "pct_acima_saida": 56.2,
+     "pct_recuperou_entrada": 35.53
     },
     {
      "horizonte_barras": 3,
-     "avaliacoes": 727,
-     "mediana_retorno_desde_saida_pct": -0.1326,
-     "pct_acima_saida": 48.14,
-     "pct_recuperou_entrada": 43.47
+     "avaliacoes": 734,
+     "mediana_retorno_desde_saida_pct": -0.1133,
+     "pct_acima_saida": 48.23,
+     "pct_recuperou_entrada": 44.01
     },
     {
      "horizonte_barras": 7,
@@ -4324,22 +4318,22 @@
     "mae_medio_pct": -6.0599,
     "duracao_mediana_horas": 35.991,
     "pos_saida": {
-     "trades_rastreados": 102,
-     "avaliacoes": 284,
+     "trades_rastreados": 103,
+     "avaliacoes": 292,
      "por_horizonte": [
       {
        "horizonte_barras": 1,
-       "avaliacoes": 102,
-       "mediana_retorno_desde_saida_pct": -0.0807,
-       "pct_acima_saida": 47.06,
-       "pct_recuperou_entrada": 53.92
+       "avaliacoes": 103,
+       "mediana_retorno_desde_saida_pct": -0.084,
+       "pct_acima_saida": 46.6,
+       "pct_recuperou_entrada": 54.37
       },
       {
        "horizonte_barras": 3,
-       "avaliacoes": 94,
-       "mediana_retorno_desde_saida_pct": -0.1704,
-       "pct_acima_saida": 44.68,
-       "pct_recuperou_entrada": 56.38
+       "avaliacoes": 101,
+       "mediana_retorno_desde_saida_pct": -0.1368,
+       "pct_acima_saida": 45.54,
+       "pct_recuperou_entrada": 59.41
       },
       {
        "horizonte_barras": 7,
@@ -5405,7 +5399,7 @@
     "inicial_usdt": 1200.0,
     "equity_usdt": 1200.0,
     "retorno_pct": 0.0,
-    "capturado_em": "2026-12-07T12:08:42+00:00",
+    "capturado_em": "2026-12-07T16:08:30+00:00",
     "agentes": 3,
     "pnl_realizado_usdt": 0.0,
     "aberturas": 0,
