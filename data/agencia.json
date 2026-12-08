@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T12:08:43+00:00",
+ "gerado_em": "2026-12-08T16:08:23+00:00",
  "inicio": "2026-10-15T22:54:07+00:00",
  "temporada": 2,
  "cemiterio": [],
@@ -1217,11 +1217,6 @@
     {
      "quando": "2026-12-06T21:08:52",
      "acao": "MANTER",
-     "detalhe": "[veloz_1] DOTUSDT LONG desde 0.503 | agora 0.523 | +4.0%"
-    },
-    {
-     "quando": "2026-12-06T21:08:52",
-     "acao": "MANTER",
      "detalhe": "[veloz_1] LTCUSDT LONG desde 33.13 | agora 34.72 | +4.8%"
     },
     {
@@ -1288,6 +1283,11 @@
      "quando": "2026-12-07T09:08:36",
      "acao": "FECHOU",
      "detalhe": "[veloz_1] LINKUSDT 3.23 LINK @ ~7.609 â€” regra de saÃ­da | P&L +0.76 USDT | orderId 346974"
+    },
+    {
+     "quando": "2026-12-08T13:08:21",
+     "acao": "MANTER",
+     "detalhe": "[veloz_1] FLOKIUSDT LONG desde 0.00001444 | agora 0.00001418 | -1.8%"
     }
    ],
    "ranking": 21
@@ -2909,7 +2909,7 @@
   }
  ],
  "aprendizado": {
-  "gerado_em": "2026-12-08T12:08:44+00:00",
+  "gerado_em": "2026-12-08T16:08:24+00:00",
   "politica": {
    "modo": "observar_e_diagnosticar",
    "mudancas_de_regras_aplicadas": 0,
@@ -2941,7 +2941,7 @@
   },
   "pos_saida": {
    "trades_rastreados": 774,
-   "avaliacoes": 2265,
+   "avaliacoes": 2266,
    "por_horizonte": [
     {
      "horizonte_barras": 1,
@@ -2959,10 +2959,10 @@
     },
     {
      "horizonte_barras": 7,
-     "avaliacoes": 718,
+     "avaliacoes": 719,
      "mediana_retorno_desde_saida_pct": -2.0314,
-     "pct_acima_saida": 33.84,
-     "pct_recuperou_entrada": 47.49
+     "pct_acima_saida": 33.8,
+     "pct_recuperou_entrada": 47.57
     }
    ],
    "linhas_invalidas": 0
@@ -4420,7 +4420,7 @@
     "duracao_mediana_horas": 35.991,
     "pos_saida": {
      "trades_rastreados": 103,
-     "avaliacoes": 308,
+     "avaliacoes": 309,
      "por_horizonte": [
       {
        "horizonte_barras": 1,
@@ -4438,10 +4438,10 @@
       },
       {
        "horizonte_barras": 7,
-       "avaliacoes": 102,
-       "mediana_retorno_desde_saida_pct": 0.3252,
-       "pct_acima_saida": 53.92,
-       "pct_recuperou_entrada": 63.73
+       "avaliacoes": 103,
+       "mediana_retorno_desde_saida_pct": 0.2849,
+       "pct_acima_saida": 53.4,
+       "pct_recuperou_entrada": 64.08
       }
      ]
     },
@@ -5612,7 +5612,7 @@
     "inicial_usdt": 1200.0,
     "equity_usdt": 1200.0,
     "retorno_pct": 0.0,
-    "capturado_em": "2026-12-08T12:08:43+00:00",
+    "capturado_em": "2026-12-08T16:08:23+00:00",
     "agentes": 3,
     "pnl_realizado_usdt": 0.0,
     "aberturas": 0,
