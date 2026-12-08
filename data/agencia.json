@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T08:08:32+00:00",
+ "gerado_em": "2026-12-08T12:08:43+00:00",
  "inicio": "2026-10-15T22:54:07+00:00",
  "temporada": 2,
  "cemiterio": [],
@@ -1409,21 +1409,6 @@
     }
    ],
    "eventos": [
-    {
-     "quando": "2026-12-05T21:10:04",
-     "acao": "ORDEM LONG",
-     "detalhe": "[reversao_5] BNBUSDT 0.04 BNB (~17.06 USDT) @ ~426.47 | stop 357.42857 | saÃ­da por regra | risco ~2.76 USDT Ã—1.5 | orderId 728332"
-    },
-    {
-     "quando": "2026-12-05T21:10:06",
-     "acao": "ORDEM LONG",
-     "detalhe": "[reversao_5] XRPUSDT 21.8 XRP (~16.09 USDT) @ ~0.7379 | stop 0.6118 | saÃ­da por regra | risco ~2.76 USDT Ã—1.5 | orderId 288198"
-    },
-    {
-     "quando": "2026-12-05T21:10:08",
-     "acao": "ORDEM LONG",
-     "detalhe": "[reversao_5] TRXUSDT 180.5 TRX (~46.06 USDT) @ ~0.2552 | stop 0.23984286 | saÃ­da por regra | risco ~2.76 USDT Ã—1.5 | orderId 37295"
-    },
     {
      "quando": "2026-12-06T21:08:46",
      "acao": "MANTER",
@@ -2924,7 +2909,7 @@
   }
  ],
  "aprendizado": {
-  "gerado_em": "2026-12-08T08:08:33+00:00",
+  "gerado_em": "2026-12-08T12:08:44+00:00",
   "politica": {
    "modo": "observar_e_diagnosticar",
    "mudancas_de_regras_aplicadas": 0,
@@ -2956,7 +2941,7 @@
   },
   "pos_saida": {
    "trades_rastreados": 774,
-   "avaliacoes": 2264,
+   "avaliacoes": 2265,
    "por_horizonte": [
     {
      "horizonte_barras": 1,
@@ -2974,10 +2959,10 @@
     },
     {
      "horizonte_barras": 7,
-     "avaliacoes": 717,
+     "avaliacoes": 718,
      "mediana_retorno_desde_saida_pct": -2.0314,
-     "pct_acima_saida": 33.75,
-     "pct_recuperou_entrada": 47.42
+     "pct_acima_saida": 33.84,
+     "pct_recuperou_entrada": 47.49
     }
    ],
    "linhas_invalidas": 0
@@ -4435,7 +4420,7 @@
     "duracao_mediana_horas": 35.991,
     "pos_saida": {
      "trades_rastreados": 103,
-     "avaliacoes": 307,
+     "avaliacoes": 308,
      "por_horizonte": [
       {
        "horizonte_barras": 1,
@@ -4453,10 +4438,10 @@
       },
       {
        "horizonte_barras": 7,
-       "avaliacoes": 101,
-       "mediana_retorno_desde_saida_pct": 0.2849,
-       "pct_acima_saida": 53.47,
-       "pct_recuperou_entrada": 63.37
+       "avaliacoes": 102,
+       "mediana_retorno_desde_saida_pct": 0.3252,
+       "pct_acima_saida": 53.92,
+       "pct_recuperou_entrada": 63.73
       }
      ]
     },
@@ -5627,7 +5612,7 @@
     "inicial_usdt": 1200.0,
     "equity_usdt": 1200.0,
     "retorno_pct": 0.0,
-    "capturado_em": "2026-12-08T08:08:32+00:00",
+    "capturado_em": "2026-12-08T12:08:43+00:00",
     "agentes": 3,
     "pnl_realizado_usdt": 0.0,
     "aberturas": 0,
