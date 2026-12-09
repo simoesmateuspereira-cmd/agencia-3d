@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T08:08:30+00:00",
+ "gerado_em": "2026-12-09T12:08:50+00:00",
  "inicio": "2026-10-15T22:54:07+00:00",
  "temporada": 2,
  "cemiterio": [],
@@ -1173,16 +1173,16 @@
    "apelido": "Reversão 4h",
    "time": "veloz",
    "cor": "#a78bfa",
-   "equity": 380.92,
+   "equity": 382.93,
    "cota_inicial": 400.0,
-   "retorno_pct": -4.77,
+   "retorno_pct": -4.27,
    "sharpe": -1.32,
    "max_dd": 16.43,
    "status": "confiante",
    "vida": 93.2,
    "morta": false,
    "geracao": 1,
-   "aberturas": 64,
+   "aberturas": 65,
    "vitorias": 38,
    "derrotas": 24,
    "pnl": -20.09,
@@ -1232,19 +1232,19 @@
      "quantidade": 589122.0,
      "gasto_usdt": 10.94,
      "aberta_em": "2026-12-05T00:10:56+00:00"
+    },
+    {
+     "simbolo": "WIFUSDT",
+     "lado": "long",
+     "entrada": 0.115,
+     "stop": 0.10874286,
+     "alvo": null,
+     "quantidade": 436.86,
+     "gasto_usdt": 50.2389,
+     "aberta_em": "2026-12-09T12:08:40+00:00"
     }
    ],
    "eventos": [
-    {
-     "quando": "2026-12-07T01:08:25",
-     "acao": "FECHOU",
-     "detalhe": "[veloz_1] BNBUSDT 0.056 BNB @ ~460.31 â€” regra de saÃ­da | P&L +1.63 USDT | orderId 975833"
-    },
-    {
-     "quando": "2026-12-07T01:08:27",
-     "acao": "FECHOU",
-     "detalhe": "[veloz_1] XRPUSDT 35.3 XRP @ ~0.7769 â€” regra de saÃ­da | P&L +1.76 USDT | orderId 360397"
-    },
     {
      "quando": "2026-12-07T01:08:28",
      "acao": "FECHOU",
@@ -1309,6 +1309,16 @@
      "quando": "2026-12-09T05:08:25",
      "acao": "MANTER",
      "detalhe": "[veloz_1] FLOKIUSDT LONG desde 0.00001444 | agora 0.00001421 | -1.6%"
+    },
+    {
+     "quando": "2026-12-09T09:08:40",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_1] WIFUSDT 436.86 WIF (~50.24 USDT) @ ~0.115 | stop 0.10874286 | saÃ­da por regra | risco ~2.86 USDT Ã—1.5 | orderId 119462"
+    },
+    {
+     "quando": "2026-12-09T09:08:42",
+     "acao": "MANTER",
+     "detalhe": "[veloz_1] FLOKIUSDT LONG desde 0.00001444 | agora 0.00001417 | -1.9%"
     }
    ],
    "ranking": 21
@@ -1431,11 +1441,6 @@
     }
    ],
    "eventos": [
-    {
-     "quando": "2026-12-06T21:08:46",
-     "acao": "MANTER",
-     "detalhe": "[reversao_5] TRXUSDT LONG desde 0.2552 | agora 0.2641 | +3.5%"
-    },
     {
      "quando": "2026-12-07T21:08:39",
      "acao": "MANTER",
@@ -2888,16 +2893,16 @@
    "apelido": "Grid 4h",
    "time": "veloz",
    "cor": "#a78bfa",
-   "equity": 305.3,
+   "equity": 306.75,
    "cota_inicial": 400.0,
-   "retorno_pct": -23.67,
+   "retorno_pct": -23.31,
    "sharpe": -6.92,
    "max_dd": 24.8,
    "status": "pressionada",
    "vida": 56.3,
    "morta": false,
    "geracao": 1,
-   "aberturas": 108,
+   "aberturas": 110,
    "vitorias": 38,
    "derrotas": 65,
    "pnl": -95.05,
@@ -2977,6 +2982,26 @@
      "quantidade": 243.77,
      "gasto_usdt": 28.5698,
      "aberta_em": "2026-12-09T08:08:30+00:00"
+    },
+    {
+     "simbolo": "NEARUSDT",
+     "lado": "long",
+     "entrada": 2.795,
+     "stop": 2.6784,
+     "alvo": null,
+     "quantidade": 10.2,
+     "gasto_usdt": 28.509,
+     "aberta_em": "2026-12-09T12:08:45+00:00"
+    },
+    {
+     "simbolo": "FLOKIUSDT",
+     "lado": "long",
+     "entrada": 1.419e-05,
+     "stop": 1.36e-05,
+     "alvo": null,
+     "quantidade": 2026779.0,
+     "gasto_usdt": 28.76,
+     "aberta_em": "2026-12-09T12:08:50+00:00"
     }
    ],
    "eventos": [
@@ -3004,13 +3029,38 @@
      "quando": "2026-12-09T05:08:30",
      "acao": "ORDEM LONG",
      "detalhe": "[veloz_4] WIFUSDT 243.77 WIF (~28.57 USDT) @ ~0.1172 | stop 0.112704 | saÃ­da por regra | risco ~1.14 USDT Ã—0.75 | orderId 117746"
+    },
+    {
+     "quando": "2026-12-09T09:08:42",
+     "acao": "MANTER",
+     "detalhe": "[veloz_4] LINKUSDT LONG desde 7.268 | agora 7.295 | +0.4%"
+    },
+    {
+     "quando": "2026-12-09T09:08:42",
+     "acao": "MANTER",
+     "detalhe": "[veloz_4] ATOMUSDT LONG desde 1.01 | agora 0.999 | -1.1%"
+    },
+    {
+     "quando": "2026-12-09T09:08:45",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_4] NEARUSDT 10.2 NEAR (~28.51 USDT) @ ~2.795 | stop 2.6784 | saÃ­da por regra | risco ~1.14 USDT Ã—0.75 | orderId 354872"
+    },
+    {
+     "quando": "2026-12-09T09:08:47",
+     "acao": "MANTER",
+     "detalhe": "[veloz_4] WIFUSDT LONG desde 0.1172 | agora 0.1153 | -1.6%"
+    },
+    {
+     "quando": "2026-12-09T09:08:50",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_4] FLOKIUSDT 2026779.0 FLOKI (~28.76 USDT) @ ~0.00001419 | stop 0.0000136032 | saÃ­da por regra | risco ~1.15 USDT Ã—0.75 | orderId 77551"
     }
    ],
    "ranking": 30
   }
  ],
  "aprendizado": {
-  "gerado_em": "2026-12-09T08:08:31+00:00",
+  "gerado_em": "2026-12-09T12:08:51+00:00",
   "politica": {
    "modo": "observar_e_diagnosticar",
    "mudancas_de_regras_aplicadas": 0,
@@ -3018,14 +3068,14 @@
    "amostra_minima_para_hipotese": 5
   },
   "resumo": {
-   "aberturas_registradas": 810,
+   "aberturas_registradas": 813,
    "fechadas": 774,
    "completas": 702,
    "legadas": 72,
    "fechamentos_duplicados": 56,
    "linhas_invalidas": 0,
-   "posicoes_abertas": 81,
-   "abertas_com_memoria": 81,
+   "posicoes_abertas": 84,
+   "abertas_com_memoria": 84,
    "abertas_legadas_sem_memoria": 0,
    "metricas": {
     "trades": 774,
@@ -5713,7 +5763,7 @@
     "inicial_usdt": 1200.0,
     "equity_usdt": 1200.0,
     "retorno_pct": 0.0,
-    "capturado_em": "2026-12-09T08:08:30+00:00",
+    "capturado_em": "2026-12-09T12:08:50+00:00",
     "agentes": 3,
     "pnl_realizado_usdt": 0.0,
     "aberturas": 0,
@@ -5722,8 +5772,8 @@
     "posicoes_abertas": 0,
     "fundo": {
      "inicial_usdt": 12500.0,
-     "equity_usdt": 12056.21,
-     "retorno_pct": -3.5503
+     "equity_usdt": 12059.67,
+     "retorno_pct": -3.5226
     }
    },
    "delta": {
@@ -5732,7 +5782,7 @@
     "pnl_realizado_usdt": 32.81,
     "aberturas": -47,
     "posicoes_abertas": -7,
-    "fundo_retorno_pp": -2.6123
+    "fundo_retorno_pp": -2.5846
    }
   }
  }
