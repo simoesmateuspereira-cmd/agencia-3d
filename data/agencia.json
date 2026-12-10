@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T00:08:25+00:00",
+ "gerado_em": "2026-12-10T04:08:31+00:00",
  "inicio": "2026-10-15T22:54:07+00:00",
  "temporada": 2,
  "cemiterio": [],
@@ -1557,6 +1557,11 @@
      "quando": "2026-12-09T21:08:19",
      "acao": "MANTER",
      "detalhe": "[veloz_1] WIFUSDT LONG desde 0.115 | agora 0.1158 | +0.7%"
+    },
+    {
+     "quando": "2026-12-10T01:08:29",
+     "acao": "MANTER",
+     "detalhe": "[veloz_1] WIFUSDT LONG desde 0.115 | agora 0.1163 | +1.1%"
     }
    ],
    "ranking": 23
@@ -3017,31 +3022,6 @@
    ],
    "eventos": [
     {
-     "quando": "2026-12-09T09:08:45",
-     "acao": "ORDEM LONG",
-     "detalhe": "[veloz_4] NEARUSDT 10.2 NEAR (~28.51 USDT) @ ~2.795 | stop 2.6784 | saÃ­da por regra | risco ~1.14 USDT Ã—0.75 | orderId 354872"
-    },
-    {
-     "quando": "2026-12-09T09:08:47",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] WIFUSDT LONG desde 0.1172 | agora 0.1153 | -1.6%"
-    },
-    {
-     "quando": "2026-12-09T09:08:50",
-     "acao": "ORDEM LONG",
-     "detalhe": "[veloz_4] FLOKIUSDT 2026779.0 FLOKI (~28.76 USDT) @ ~0.00001419 | stop 0.0000136032 | saÃ­da por regra | risco ~1.15 USDT Ã—0.75 | orderId 77551"
-    },
-    {
-     "quando": "2026-12-09T13:08:27",
-     "acao": "FECHOU",
-     "detalhe": "[veloz_4] LINKUSDT 3.92 LINK @ ~7.608 â€” regra de saÃ­da | P&L +1.29 USDT | orderId 460940"
-    },
-    {
-     "quando": "2026-12-09T13:08:27",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] ATOMUSDT LONG desde 1.01 | agora 1.024 | +1.4%"
-    },
-    {
      "quando": "2026-12-09T13:08:29",
      "acao": "FECHOU",
      "detalhe": "[veloz_4] NEARUSDT 10.2 NEAR @ ~2.91 â€” regra de saÃ­da | P&L +0.69 USDT | orderId 363022"
@@ -3090,13 +3070,38 @@
      "quando": "2026-12-09T21:08:24",
      "acao": "ORDEM LONG",
      "detalhe": "[veloz_4] WIFUSDT 248.36 WIF (~28.81 USDT) @ ~0.116 | stop 0.111168 | saÃ­da por regra | risco ~1.15 USDT Ã—0.75 | orderId 126849"
+    },
+    {
+     "quando": "2026-12-10T01:08:30",
+     "acao": "MANTER",
+     "detalhe": "[veloz_4] ATOMUSDT LONG desde 1.01 | agora 1.02 | +1.0%"
+    },
+    {
+     "quando": "2026-12-10T01:08:30",
+     "acao": "MANTER",
+     "detalhe": "[veloz_4] NEARUSDT LONG desde 2.774 | agora 2.787 | +0.5%"
+    },
+    {
+     "quando": "2026-12-10T01:08:31",
+     "acao": "MANTER",
+     "detalhe": "[veloz_4] PEPEUSDT LONG desde 0.00000344 | agora 0.00000361 | +4.9%"
+    },
+    {
+     "quando": "2026-12-10T01:08:31",
+     "acao": "MANTER",
+     "detalhe": "[veloz_4] WIFUSDT LONG desde 0.116 | agora 0.1163 | +0.3%"
+    },
+    {
+     "quando": "2026-12-10T01:08:31",
+     "acao": "MANTER",
+     "detalhe": "[veloz_4] FLOKIUSDT LONG desde 0.00001419 | agora 0.00001443 | +1.7%"
     }
    ],
    "ranking": 30
   }
  ],
  "aprendizado": {
-  "gerado_em": "2026-12-10T00:08:26+00:00",
+  "gerado_em": "2026-12-10T04:08:32+00:00",
   "politica": {
    "modo": "observar_e_diagnosticar",
    "mudancas_de_regras_aplicadas": 0,
@@ -3128,21 +3133,21 @@
   },
   "pos_saida": {
    "trades_rastreados": 779,
-   "avaliacoes": 2277,
+   "avaliacoes": 2280,
    "por_horizonte": [
     {
      "horizonte_barras": 1,
      "avaliacoes": 779,
-     "mediana_retorno_desde_saida_pct": 0.2342,
-     "pct_acima_saida": 55.97,
-     "pct_recuperou_entrada": 35.69
+     "mediana_retorno_desde_saida_pct": 0.2353,
+     "pct_acima_saida": 56.1,
+     "pct_recuperou_entrada": 35.94
     },
     {
      "horizonte_barras": 3,
-     "avaliacoes": 774,
-     "mediana_retorno_desde_saida_pct": 0.0837,
-     "pct_acima_saida": 50.78,
-     "pct_recuperou_entrada": 42.25
+     "avaliacoes": 777,
+     "mediana_retorno_desde_saida_pct": 0.0618,
+     "pct_acima_saida": 50.58,
+     "pct_recuperou_entrada": 42.47
     },
     {
      "horizonte_barras": 7,
@@ -4607,21 +4612,21 @@
     "duracao_mediana_horas": 35.995,
     "pos_saida": {
      "trades_rastreados": 104,
-     "avaliacoes": 310,
+     "avaliacoes": 311,
      "por_horizonte": [
       {
        "horizonte_barras": 1,
        "avaliacoes": 104,
-       "mediana_retorno_desde_saida_pct": -0.0975,
-       "pct_acima_saida": 46.15,
-       "pct_recuperou_entrada": 54.81
+       "mediana_retorno_desde_saida_pct": -0.0807,
+       "pct_acima_saida": 47.12,
+       "pct_recuperou_entrada": 56.73
       },
       {
        "horizonte_barras": 3,
-       "avaliacoes": 103,
-       "mediana_retorno_desde_saida_pct": -0.1368,
-       "pct_acima_saida": 45.63,
-       "pct_recuperou_entrada": 62.14
+       "avaliacoes": 104,
+       "mediana_retorno_desde_saida_pct": -0.1536,
+       "pct_acima_saida": 45.19,
+       "pct_recuperou_entrada": 62.5
       },
       {
        "horizonte_barras": 7,
@@ -5471,7 +5476,7 @@
     "duracao_mediana_horas": 16.004,
     "pos_saida": {
      "trades_rastreados": 190,
-     "avaliacoes": 564,
+     "avaliacoes": 566,
      "por_horizonte": [
       {
        "horizonte_barras": 1,
@@ -5482,10 +5487,10 @@
       },
       {
        "horizonte_barras": 3,
-       "avaliacoes": 187,
-       "mediana_retorno_desde_saida_pct": -0.3904,
-       "pct_acima_saida": 41.71,
-       "pct_recuperou_entrada": 58.29
+       "avaliacoes": 189,
+       "mediana_retorno_desde_saida_pct": -0.4118,
+       "pct_acima_saida": 41.27,
+       "pct_recuperou_entrada": 58.73
       },
       {
        "horizonte_barras": 7,
@@ -5799,7 +5804,7 @@
     "inicial_usdt": 1200.0,
     "equity_usdt": 1200.0,
     "retorno_pct": 0.0,
-    "capturado_em": "2026-12-10T00:08:25+00:00",
+    "capturado_em": "2026-12-10T04:08:31+00:00",
     "agentes": 3,
     "pnl_realizado_usdt": 0.0,
     "aberturas": 0,
