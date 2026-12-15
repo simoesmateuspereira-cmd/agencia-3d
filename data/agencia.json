@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T20:08:56+00:00",
+ "gerado_em": "2026-12-15T00:09:31+00:00",
  "inicio": "2026-10-15T22:54:07+00:00",
  "temporada": 2,
  "cemiterio": [],
@@ -213,6 +213,7 @@
     500.0,
     500.0,
     500.0,
+    500.0,
     500.0
    ],
    "posicoes": [],
@@ -239,6 +240,7 @@
    "derrotas": 0,
    "pnl": 0.0,
    "historico": [
+    500.0,
     500.0,
     500.0,
     500.0,
@@ -321,6 +323,7 @@
     500.0,
     500.0,
     500.0,
+    500.0,
     500.0
    ],
    "posicoes": [],
@@ -347,6 +350,7 @@
    "derrotas": 0,
    "pnl": 0.0,
    "historico": [
+    500.0,
     500.0,
     500.0,
     500.0,
@@ -429,6 +433,7 @@
     500.0,
     500.0,
     500.0,
+    500.0,
     500.0
    ],
    "posicoes": [],
@@ -455,6 +460,7 @@
    "derrotas": 0,
    "pnl": 0.0,
    "historico": [
+    400.0,
     400.0,
     400.0,
     400.0,
@@ -537,6 +543,7 @@
     400.0,
     400.0,
     400.0,
+    400.0,
     400.0
    ],
    "posicoes": [],
@@ -563,6 +570,7 @@
    "derrotas": 0,
    "pnl": 0.0,
    "historico": [
+    400.0,
     400.0,
     400.0,
     400.0,
@@ -645,6 +653,7 @@
     400.0,
     400.0,
     400.0,
+    400.0,
     400.0
    ],
    "posicoes": [],
@@ -671,6 +680,7 @@
    "derrotas": 0,
    "pnl": 0.0,
    "historico": [
+    400.0,
     400.0,
     400.0,
     400.0,
@@ -753,6 +763,7 @@
     400.0,
     400.0,
     400.0,
+    400.0,
     400.0
    ],
    "posicoes": [],
@@ -779,6 +790,7 @@
    "derrotas": 0,
    "pnl": 0.0,
    "historico": [
+    400.0,
     400.0,
     400.0,
     400.0,
@@ -861,6 +873,7 @@
     400.0,
     400.0,
     400.0,
+    400.0,
     400.0
    ],
    "posicoes": [],
@@ -887,6 +900,7 @@
    "derrotas": 0,
    "pnl": 0.0,
    "historico": [
+    400.0,
     400.0,
     400.0,
     400.0,
@@ -969,6 +983,7 @@
     400.0,
     400.0,
     400.0,
+    400.0,
     400.0
    ],
    "posicoes": [],
@@ -995,6 +1010,7 @@
    "derrotas": 0,
    "pnl": 0.0,
    "historico": [
+    400.0,
     400.0,
     400.0,
     400.0,
@@ -1077,6 +1093,7 @@
     400.0,
     400.0,
     400.0,
+    400.0,
     400.0
    ],
    "posicoes": [],
@@ -1089,13 +1106,13 @@
    "apelido": "Sniper",
    "time": "rompimento",
    "cor": "#f472b6",
-   "equity": 398.44,
+   "equity": 398.1,
    "cota_inicial": 400.0,
-   "retorno_pct": -0.39,
-   "sharpe": -5.9,
-   "max_dd": 0.4,
+   "retorno_pct": -0.47,
+   "sharpe": -6.78,
+   "max_dd": 0.48,
    "status": "confiante",
-   "vida": 99.2,
+   "vida": 99.0,
    "morta": false,
    "geracao": 1,
    "aberturas": 1,
@@ -1131,7 +1148,8 @@
     398.62,
     398.54,
     398.39,
-    398.44
+    398.44,
+    398.1
    ],
    "posicoes": [
     {
@@ -1154,13 +1172,13 @@
    "apelido": "Curta",
    "time": "rompimento",
    "cor": "#f472b6",
-   "equity": 397.08,
+   "equity": 396.74,
    "cota_inicial": 400.0,
-   "retorno_pct": -0.73,
-   "sharpe": -5.49,
-   "max_dd": 0.74,
+   "retorno_pct": -0.81,
+   "sharpe": -5.99,
+   "max_dd": 0.81,
    "status": "confiante",
-   "vida": 98.4,
+   "vida": 98.2,
    "morta": false,
    "geracao": 1,
    "aberturas": 2,
@@ -1196,7 +1214,8 @@
     397.26,
     397.17,
     397.03,
-    397.08
+    397.08,
+    396.74
    ],
    "posicoes": [
     {
@@ -1219,10 +1238,10 @@
    "apelido": "Rompimento 4h",
    "time": "veloz",
    "cor": "#a78bfa",
-   "equity": 395.24,
+   "equity": 395.22,
    "cota_inicial": 400.0,
    "retorno_pct": -1.19,
-   "sharpe": -3.73,
+   "sharpe": -3.68,
    "max_dd": 1.92,
    "status": "confiante",
    "vida": 96.5,
@@ -1261,7 +1280,8 @@
     392.32,
     392.94,
     393.4,
-    395.24
+    395.24,
+    395.22
    ],
    "posicoes": [
     {
@@ -1296,21 +1316,6 @@
     }
    ],
    "eventos": [
-    {
-     "quando": "2026-12-14T01:08:22",
-     "acao": "MANTER",
-     "detalhe": "[veloz_2] DOTUSDT LONG desde 0.551 | agora 0.568 | +3.1%"
-    },
-    {
-     "quando": "2026-12-14T01:08:22",
-     "acao": "MANTER",
-     "detalhe": "[veloz_2] LTCUSDT LONG desde 38 | agora 40.04 | +5.4%"
-    },
-    {
-     "quando": "2026-12-14T01:08:22",
-     "acao": "MANTER",
-     "detalhe": "[veloz_2] TRXUSDT LONG desde 0.2727 | agora 0.2774 | +1.7%"
-    },
     {
      "quando": "2026-12-14T05:08:33",
      "acao": "MANTER",
@@ -1370,9 +1375,155 @@
      "quando": "2026-12-14T17:08:39",
      "acao": "MANTER",
      "detalhe": "[veloz_2] TRXUSDT LONG desde 0.2727 | agora 0.2786 | +2.2%"
+    },
+    {
+     "quando": "2026-12-14T21:09:06",
+     "acao": "MANTER",
+     "detalhe": "[veloz_2] DOTUSDT LONG desde 0.551 | agora 0.542 | -1.6%"
+    },
+    {
+     "quando": "2026-12-14T21:09:06",
+     "acao": "MANTER",
+     "detalhe": "[veloz_2] LTCUSDT LONG desde 38 | agora 39.63 | +4.3%"
+    },
+    {
+     "quando": "2026-12-14T21:09:06",
+     "acao": "MANTER",
+     "detalhe": "[veloz_2] TRXUSDT LONG desde 0.2727 | agora 0.2785 | +2.1%"
     }
    ],
    "ranking": 20
+  },
+  {
+   "chave": "veloz_5",
+   "nome": "Veloz (4h) Tendência 4h",
+   "apelido": "Tendência 4h",
+   "time": "veloz",
+   "cor": "#a78bfa",
+   "equity": 374.59,
+   "cota_inicial": 400.0,
+   "retorno_pct": -6.35,
+   "sharpe": -10.94,
+   "max_dd": 6.48,
+   "status": "confiante",
+   "vida": 86.1,
+   "morta": false,
+   "geracao": 1,
+   "aberturas": 44,
+   "vitorias": 7,
+   "derrotas": 37,
+   "pnl": -25.41,
+   "historico": [
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    399.17,
+    397.4,
+    397.4,
+    397.4,
+    397.4,
+    395.74,
+    393.46,
+    394.37,
+    388.81,
+    386.85,
+    386.1,
+    385.57,
+    383.39,
+    379.46,
+    376.25,
+    376.09,
+    376.09,
+    376.09,
+    376.09,
+    376.09,
+    376.09,
+    374.08,
+    374.3,
+    375.07,
+    376.24,
+    374.59
+   ],
+   "posicoes": [],
+   "eventos": [
+    {
+     "quando": "2026-12-14T01:08:34",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] UNIUSDT LONG desde 3.976 | agora 4.006 | +0.8%"
+    },
+    {
+     "quando": "2026-12-14T05:08:36",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] BNBUSDT LONG desde 450.34 | agora 447.38 | -0.7%"
+    },
+    {
+     "quando": "2026-12-14T05:08:36",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] AVAXUSDT LONG desde 5.846 | agora 5.761 | -1.5%"
+    },
+    {
+     "quando": "2026-12-14T05:08:36",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] UNIUSDT LONG desde 3.976 | agora 4.019 | +1.1%"
+    },
+    {
+     "quando": "2026-12-14T09:09:03",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] BNBUSDT LONG desde 450.34 | agora 446.2 | -0.9%"
+    },
+    {
+     "quando": "2026-12-14T09:09:03",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] AVAXUSDT LONG desde 5.846 | agora 5.689 | -2.7%"
+    },
+    {
+     "quando": "2026-12-14T09:09:03",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] UNIUSDT LONG desde 3.976 | agora 4.007 | +0.8%"
+    },
+    {
+     "quando": "2026-12-14T13:08:49",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] BNBUSDT LONG desde 450.34 | agora 447.51 | -0.6%"
+    },
+    {
+     "quando": "2026-12-14T13:08:49",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] AVAXUSDT LONG desde 5.846 | agora 5.735 | -1.9%"
+    },
+    {
+     "quando": "2026-12-14T13:08:49",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] UNIUSDT LONG desde 3.976 | agora 3.986 | +0.3%"
+    },
+    {
+     "quando": "2026-12-14T17:08:56",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_5] BNBUSDT 0.077 BNB @ ~444.25 â€” regra de saÃ­da | P&L -0.52 USDT | orderId 2315244"
+    },
+    {
+     "quando": "2026-12-14T17:08:56",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] AVAXUSDT LONG desde 5.846 | agora 5.67 | -3.0%"
+    },
+    {
+     "quando": "2026-12-14T17:08:56",
+     "acao": "MANTER",
+     "detalhe": "[veloz_5] UNIUSDT LONG desde 3.976 | agora 3.919 | -1.4%"
+    },
+    {
+     "quando": "2026-12-14T21:09:30",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_5] AVAXUSDT 3.59 AVAX @ ~5.565 â€” stop atingido (5.59) | P&L -1.00 USDT | orderId 521802"
+    },
+    {
+     "quando": "2026-12-14T21:09:31",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_5] UNIUSDT 5.56 UNI @ ~3.797 â€” stop atingido (3.81) | P&L -0.93 USDT | orderId 447277"
+    }
+   ],
+   "ranking": 21
   },
   {
    "chave": "reversao_5",
@@ -1380,16 +1531,16 @@
    "apelido": "Profunda",
    "time": "reversao",
    "cor": "#60a5fa",
-   "equity": 377.98,
+   "equity": 373.8,
    "cota_inicial": 400.0,
-   "retorno_pct": -5.51,
-   "sharpe": -2.89,
+   "retorno_pct": -6.55,
+   "sharpe": -3.39,
    "max_dd": 8.49,
    "status": "confiante",
-   "vida": 80.7,
+   "vida": 78.4,
    "morta": false,
    "geracao": 1,
-   "aberturas": 19,
+   "aberturas": 20,
    "vitorias": 1,
    "derrotas": 11,
    "pnl": -25.83,
@@ -1422,7 +1573,8 @@
     375.67,
     376.37,
     377.05,
-    377.98
+    377.98,
+    373.8
    ],
    "posicoes": [
     {
@@ -1494,34 +1646,19 @@
      "quantidade": 180.5,
      "gasto_usdt": 46.0636,
      "aberta_em": "2026-12-06T00:10:08+00:00"
+    },
+    {
+     "simbolo": "LINKUSDT",
+     "lado": "long",
+     "entrada": 6.895,
+     "stop": 5.78185714,
+     "alvo": null,
+     "quantidade": 2.52,
+     "gasto_usdt": 17.3754,
+     "aberta_em": "2026-12-15T00:08:45+00:00"
     }
    ],
    "eventos": [
-    {
-     "quando": "2026-12-12T21:08:31",
-     "acao": "MANTER",
-     "detalhe": "[reversao_5] BTCUSDT LONG desde 44696.72 | agora 47625.38 | +6.6%"
-    },
-    {
-     "quando": "2026-12-12T21:08:31",
-     "acao": "MANTER",
-     "detalhe": "[reversao_5] ETHUSDT LONG desde 1337.02 | agora 1458.35 | +9.1%"
-    },
-    {
-     "quando": "2026-12-12T21:08:31",
-     "acao": "MANTER",
-     "detalhe": "[reversao_5] BNBUSDT LONG desde 426.47 | agora 449.78 | +5.5%"
-    },
-    {
-     "quando": "2026-12-12T21:08:31",
-     "acao": "MANTER",
-     "detalhe": "[reversao_5] XRPUSDT LONG desde 0.7379 | agora 0.7776 | +5.4%"
-    },
-    {
-     "quando": "2026-12-12T21:08:31",
-     "acao": "MANTER",
-     "detalhe": "[reversao_5] TRXUSDT LONG desde 0.2552 | agora 0.2728 | +6.9%"
-    },
     {
      "quando": "2026-12-12T21:08:31",
      "acao": "MANTER",
@@ -1566,157 +1703,36 @@
      "quando": "2026-12-13T21:08:39",
      "acao": "MANTER",
      "detalhe": "[reversao_5] FLOKIUSDT LONG desde 0.00001607 | agora 0.00001426 | -11.3%"
-    }
-   ],
-   "ranking": 21
-  },
-  {
-   "chave": "veloz_5",
-   "nome": "Veloz (4h) Tendência 4h",
-   "apelido": "Tendência 4h",
-   "time": "veloz",
-   "cor": "#a78bfa",
-   "equity": 376.08,
-   "cota_inicial": 400.0,
-   "retorno_pct": -5.98,
-   "sharpe": -10.44,
-   "max_dd": 6.48,
-   "status": "confiante",
-   "vida": 87.0,
-   "morta": false,
-   "geracao": 1,
-   "aberturas": 44,
-   "vitorias": 7,
-   "derrotas": 35,
-   "pnl": -23.48,
-   "historico": [
-    400.0,
-    400.0,
-    400.0,
-    400.0,
-    399.17,
-    397.4,
-    397.4,
-    397.4,
-    397.4,
-    395.74,
-    393.46,
-    394.37,
-    388.81,
-    386.85,
-    386.1,
-    385.57,
-    383.39,
-    379.46,
-    376.25,
-    376.09,
-    376.09,
-    376.09,
-    376.09,
-    376.09,
-    376.09,
-    374.08,
-    374.3,
-    375.07,
-    376.24
-   ],
-   "posicoes": [
-    {
-     "simbolo": "AVAXUSDT",
-     "lado": "long",
-     "entrada": 5.846,
-     "stop": 5.58642857,
-     "alvo": 6.36814286,
-     "quantidade": 3.59,
-     "gasto_usdt": 20.9871,
-     "aberta_em": "2026-12-12T08:08:31+00:00"
     },
     {
-     "simbolo": "UNIUSDT",
-     "lado": "long",
-     "entrada": 3.976,
-     "stop": 3.81128571,
-     "alvo": 4.31742857,
-     "quantidade": 5.56,
-     "gasto_usdt": 22.1066,
-     "aberta_em": "2026-12-13T20:08:28+00:00"
-    }
-   ],
-   "eventos": [
-    {
-     "quando": "2026-12-14T01:08:32",
+     "quando": "2026-12-14T21:08:44",
      "acao": "MANTER",
-     "detalhe": "[veloz_5] AVAXUSDT LONG desde 5.846 | agora 5.73 | -2.0%"
+     "detalhe": "[reversao_5] BTCUSDT LONG desde 44696.72 | agora 45740.22 | +2.3%"
     },
     {
-     "quando": "2026-12-14T01:08:34",
-     "acao": "FECHOU",
-     "detalhe": "[veloz_5] DOTUSDT 28.46 DOT @ ~0.568 â€” stop atingido (0.56) | P&L +0.43 USDT | orderId 136743"
-    },
-    {
-     "quando": "2026-12-14T01:08:34",
+     "quando": "2026-12-14T21:08:44",
      "acao": "MANTER",
-     "detalhe": "[veloz_5] UNIUSDT LONG desde 3.976 | agora 4.006 | +0.8%"
+     "detalhe": "[reversao_5] ETHUSDT LONG desde 1337.02 | agora 1384.6 | +3.6%"
     },
     {
-     "quando": "2026-12-14T05:08:36",
+     "quando": "2026-12-14T21:08:44",
      "acao": "MANTER",
-     "detalhe": "[veloz_5] BNBUSDT LONG desde 450.34 | agora 447.38 | -0.7%"
+     "detalhe": "[reversao_5] BNBUSDT LONG desde 426.47 | agora 435.18 | +2.0%"
     },
     {
-     "quando": "2026-12-14T05:08:36",
+     "quando": "2026-12-14T21:08:44",
      "acao": "MANTER",
-     "detalhe": "[veloz_5] AVAXUSDT LONG desde 5.846 | agora 5.761 | -1.5%"
+     "detalhe": "[reversao_5] XRPUSDT LONG desde 0.7379 | agora 0.746 | +1.1%"
     },
     {
-     "quando": "2026-12-14T05:08:36",
+     "quando": "2026-12-14T21:08:45",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_5] LINKUSDT 2.52 LINK (~17.38 USDT) @ ~6.895 | stop 5.7818571 | saÃ­da por regra | risco ~2.80 USDT Ã—1.5 | orderId 681311"
+    },
+    {
+     "quando": "2026-12-14T21:08:45",
      "acao": "MANTER",
-     "detalhe": "[veloz_5] UNIUSDT LONG desde 3.976 | agora 4.019 | +1.1%"
-    },
-    {
-     "quando": "2026-12-14T09:09:03",
-     "acao": "MANTER",
-     "detalhe": "[veloz_5] BNBUSDT LONG desde 450.34 | agora 446.2 | -0.9%"
-    },
-    {
-     "quando": "2026-12-14T09:09:03",
-     "acao": "MANTER",
-     "detalhe": "[veloz_5] AVAXUSDT LONG desde 5.846 | agora 5.689 | -2.7%"
-    },
-    {
-     "quando": "2026-12-14T09:09:03",
-     "acao": "MANTER",
-     "detalhe": "[veloz_5] UNIUSDT LONG desde 3.976 | agora 4.007 | +0.8%"
-    },
-    {
-     "quando": "2026-12-14T13:08:49",
-     "acao": "MANTER",
-     "detalhe": "[veloz_5] BNBUSDT LONG desde 450.34 | agora 447.51 | -0.6%"
-    },
-    {
-     "quando": "2026-12-14T13:08:49",
-     "acao": "MANTER",
-     "detalhe": "[veloz_5] AVAXUSDT LONG desde 5.846 | agora 5.735 | -1.9%"
-    },
-    {
-     "quando": "2026-12-14T13:08:49",
-     "acao": "MANTER",
-     "detalhe": "[veloz_5] UNIUSDT LONG desde 3.976 | agora 3.986 | +0.3%"
-    },
-    {
-     "quando": "2026-12-14T17:08:56",
-     "acao": "FECHOU",
-     "detalhe": "[veloz_5] BNBUSDT 0.077 BNB @ ~444.25 â€” regra de saÃ­da | P&L -0.52 USDT | orderId 2315244"
-    },
-    {
-     "quando": "2026-12-14T17:08:56",
-     "acao": "MANTER",
-     "detalhe": "[veloz_5] AVAXUSDT LONG desde 5.846 | agora 5.67 | -3.0%"
-    },
-    {
-     "quando": "2026-12-14T17:08:56",
-     "acao": "MANTER",
-     "detalhe": "[veloz_5] UNIUSDT LONG desde 3.976 | agora 3.919 | -1.4%"
+     "detalhe": "[reversao_5] TRXUSDT LONG desde 0.2552 | agora 0.2785 | +9.1%"
     }
    ],
    "ranking": 22
@@ -1727,16 +1743,16 @@
    "apelido": "Reversão 4h",
    "time": "veloz",
    "cor": "#a78bfa",
-   "equity": 364.29,
+   "equity": 363.4,
    "cota_inicial": 400.0,
-   "retorno_pct": -8.93,
-   "sharpe": -2.02,
+   "retorno_pct": -9.15,
+   "sharpe": -2.09,
    "max_dd": 16.43,
    "status": "confiante",
-   "vida": 84.6,
+   "vida": 83.6,
    "morta": false,
    "geracao": 1,
-   "aberturas": 66,
+   "aberturas": 71,
    "vitorias": 39,
    "derrotas": 27,
    "pnl": -35.71,
@@ -1769,35 +1785,62 @@
     374.06,
     367.51,
     364.45,
-    365.29
+    365.29,
+    363.4
    ],
-   "posicoes": [],
+   "posicoes": [
+    {
+     "simbolo": "ETHUSDT",
+     "lado": "long",
+     "entrada": 1387.09,
+     "stop": 1327.26142857,
+     "alvo": null,
+     "quantidade": 0.0475,
+     "gasto_usdt": 65.8868,
+     "aberta_em": "2026-12-15T00:08:59+00:00"
+    },
+    {
+     "simbolo": "ADAUSDT",
+     "lado": "long",
+     "entrada": 0.1182,
+     "stop": 0.11295714,
+     "alvo": null,
+     "quantidade": 573.4,
+     "gasto_usdt": 67.7759,
+     "aberta_em": "2026-12-15T00:09:01+00:00"
+    },
+    {
+     "simbolo": "NEARUSDT",
+     "lado": "long",
+     "entrada": 2.301,
+     "stop": 2.167,
+     "alvo": null,
+     "quantidade": 20.9,
+     "gasto_usdt": 48.0909,
+     "aberta_em": "2026-12-15T00:09:03+00:00"
+    },
+    {
+     "simbolo": "WIFUSDT",
+     "lado": "long",
+     "entrada": 0.1054,
+     "stop": 0.10038571,
+     "alvo": null,
+     "quantidade": 524.28,
+     "gasto_usdt": 55.2591,
+     "aberta_em": "2026-12-15T00:09:04+00:00"
+    },
+    {
+     "simbolo": "DOGSUSDT",
+     "lado": "long",
+     "entrada": 1.954e-05,
+     "stop": 1.86e-05,
+     "alvo": null,
+     "quantidade": 3416069.0,
+     "gasto_usdt": 66.75,
+     "aberta_em": "2026-12-15T00:09:06+00:00"
+    }
+   ],
    "eventos": [
-    {
-     "quando": "2026-12-13T05:08:16",
-     "acao": "MANTER",
-     "detalhe": "[veloz_1] WIFUSDT LONG desde 0.115 | agora 0.1145 | -0.4%"
-    },
-    {
-     "quando": "2026-12-13T09:08:28",
-     "acao": "MANTER",
-     "detalhe": "[veloz_1] NEARUSDT LONG desde 2.625 | agora 2.493 | -5.0%"
-    },
-    {
-     "quando": "2026-12-13T09:08:28",
-     "acao": "MANTER",
-     "detalhe": "[veloz_1] WIFUSDT LONG desde 0.115 | agora 0.1135 | -1.3%"
-    },
-    {
-     "quando": "2026-12-13T13:08:50",
-     "acao": "MANTER",
-     "detalhe": "[veloz_1] NEARUSDT LONG desde 2.625 | agora 2.528 | -3.7%"
-    },
-    {
-     "quando": "2026-12-13T13:08:50",
-     "acao": "MANTER",
-     "detalhe": "[veloz_1] WIFUSDT LONG desde 0.115 | agora 0.1126 | -2.1%"
-    },
     {
      "quando": "2026-12-13T17:08:24",
      "acao": "MANTER",
@@ -1847,9 +1890,316 @@
      "quando": "2026-12-14T17:08:39",
      "acao": "FECHOU",
      "detalhe": "[veloz_1] NEARUSDT 13.3 NEAR @ ~2.377 â€” stop atingido (2.41) | P&L -3.51 USDT | orderId 508270"
+    },
+    {
+     "quando": "2026-12-14T21:08:59",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_1] ETHUSDT 0.0475 ETH (~65.89 USDT) @ ~1387.09 | stop 1327.2614 | saÃ­da por regra | risco ~2.73 USDT Ã—1.5 | orderId 2968430"
+    },
+    {
+     "quando": "2026-12-14T21:09:01",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_1] ADAUSDT 573.4 ADA (~67.78 USDT) @ ~0.1182 | stop 0.11295714 | saÃ­da por regra | risco ~2.73 USDT Ã—1.5 | orderId 223197"
+    },
+    {
+     "quando": "2026-12-14T21:09:03",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_1] NEARUSDT 20.9 NEAR (~48.09 USDT) @ ~2.301 | stop 2.167 | saÃ­da por regra | risco ~2.73 USDT Ã—1.5 | orderId 513340"
+    },
+    {
+     "quando": "2026-12-14T21:09:04",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_1] WIFUSDT 524.28 WIF (~55.26 USDT) @ ~0.1054 | stop 0.10038571 | saÃ­da por regra | risco ~2.73 USDT Ã—1.5 | orderId 172950"
+    },
+    {
+     "quando": "2026-12-14T21:09:06",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_1] DOGSUSDT 3416069.0 DOGS (~66.75 USDT) @ ~0.00001954 | stop 0.0000185971 | saÃ­da por regra | risco ~2.73 USDT Ã—1.5 | orderId 263561"
     }
    ],
    "ranking": 23
+  },
+  {
+   "chave": "reversao_6",
+   "nome": "Reversão à Média Precisa",
+   "apelido": "Precisa",
+   "time": "reversao",
+   "cor": "#60a5fa",
+   "equity": 356.16,
+   "cota_inicial": 400.0,
+   "retorno_pct": -10.96,
+   "sharpe": -4.01,
+   "max_dd": 12.94,
+   "status": "pressionada",
+   "vida": 66.1,
+   "morta": false,
+   "geracao": 1,
+   "aberturas": 37,
+   "vitorias": 4,
+   "derrotas": 18,
+   "pnl": -41.84,
+   "historico": [
+    400.36,
+    398.21,
+    402.04,
+    396.99,
+    392.82,
+    372.82,
+    374.75,
+    376.96,
+    381.26,
+    374.11,
+    380.24,
+    383.61,
+    386.4,
+    380.82,
+    381.32,
+    385.15,
+    385.69,
+    382.91,
+    373.74,
+    352.35,
+    350.01,
+    360.18,
+    360.05,
+    360.69,
+    365.69,
+    358.91,
+    360.06,
+    360.45,
+    362.19,
+    356.16
+   ],
+   "posicoes": [
+    {
+     "simbolo": "FLOKIUSDT",
+     "lado": "long",
+     "entrada": 1.605e-05,
+     "stop": 1.338e-05,
+     "alvo": null,
+     "quantidade": 1044859.0,
+     "gasto_usdt": 16.77,
+     "aberta_em": "2026-11-22T00:10:03+00:00"
+    },
+    {
+     "simbolo": "DOGSUSDT",
+     "lado": "long",
+     "entrada": 2.393e-05,
+     "stop": 1.973e-05,
+     "alvo": null,
+     "quantidade": 666527.0,
+     "gasto_usdt": 15.95,
+     "aberta_em": "2026-11-25T00:08:45+00:00"
+    },
+    {
+     "simbolo": "BTCUSDT",
+     "lado": "long",
+     "entrada": 44875.75,
+     "stop": 37597.37571429,
+     "alvo": null,
+     "quantidade": 0.00033,
+     "gasto_usdt": 14.809,
+     "aberta_em": "2026-12-05T00:10:07+00:00"
+    },
+    {
+     "simbolo": "XRPUSDT",
+     "lado": "long",
+     "entrada": 0.727,
+     "stop": 0.60734286,
+     "alvo": null,
+     "quantidade": 20.8,
+     "gasto_usdt": 15.1216,
+     "aberta_em": "2026-12-05T00:10:10+00:00"
+    },
+    {
+     "simbolo": "TRXUSDT",
+     "lado": "long",
+     "entrada": 0.266,
+     "stop": 0.25144286,
+     "alvo": null,
+     "quantidade": 180.4,
+     "gasto_usdt": 47.9864,
+     "aberta_em": "2026-12-05T00:10:17+00:00"
+    },
+    {
+     "simbolo": "ETHUSDT",
+     "lado": "long",
+     "entrada": 1335.32,
+     "stop": 1101.96428571,
+     "alvo": null,
+     "quantidade": 0.0114,
+     "gasto_usdt": 15.2226,
+     "aberta_em": "2026-12-06T00:10:14+00:00"
+    },
+    {
+     "simbolo": "BNBUSDT",
+     "lado": "long",
+     "entrada": 426.47,
+     "stop": 357.42857143,
+     "alvo": null,
+     "quantidade": 0.038,
+     "gasto_usdt": 16.2059,
+     "aberta_em": "2026-12-06T00:10:17+00:00"
+    },
+    {
+     "simbolo": "SOLUSDT",
+     "lado": "long",
+     "entrada": 56.72,
+     "stop": 46.17,
+     "alvo": null,
+     "quantidade": 0.25,
+     "gasto_usdt": 14.18,
+     "aberta_em": "2026-12-06T00:10:19+00:00"
+    },
+    {
+     "simbolo": "AVAXUSDT",
+     "lado": "long",
+     "entrada": 5.382,
+     "stop": 4.46228571,
+     "alvo": null,
+     "quantidade": 2.92,
+     "gasto_usdt": 15.7154,
+     "aberta_em": "2026-12-06T00:10:22+00:00"
+    },
+    {
+     "simbolo": "LINKUSDT",
+     "lado": "long",
+     "entrada": 7.197,
+     "stop": 6.008,
+     "alvo": null,
+     "quantidade": 2.29,
+     "gasto_usdt": 16.4811,
+     "aberta_em": "2026-12-11T00:08:53+00:00"
+    },
+    {
+     "simbolo": "DOTUSDT",
+     "lado": "long",
+     "entrada": 0.534,
+     "stop": 0.43657143,
+     "alvo": null,
+     "quantidade": 27.62,
+     "gasto_usdt": 14.7491,
+     "aberta_em": "2026-12-11T00:08:55+00:00"
+    },
+    {
+     "simbolo": "ADAUSDT",
+     "lado": "long",
+     "entrada": 0.1182,
+     "stop": 0.09917143,
+     "alvo": null,
+     "quantidade": 143.5,
+     "gasto_usdt": 16.9617,
+     "aberta_em": "2026-12-15T00:08:49+00:00"
+    },
+    {
+     "simbolo": "DOGEUSDT",
+     "lado": "long",
+     "entrada": 0.04587,
+     "stop": 0.03799714,
+     "alvo": null,
+     "quantidade": 341.0,
+     "gasto_usdt": 15.6417,
+     "aberta_em": "2026-12-15T00:08:51+00:00"
+    },
+    {
+     "simbolo": "ATOMUSDT",
+     "lado": "long",
+     "entrada": 0.94,
+     "stop": 0.78971429,
+     "alvo": null,
+     "quantidade": 17.77,
+     "gasto_usdt": 16.7038,
+     "aberta_em": "2026-12-15T00:08:52+00:00"
+    },
+    {
+     "simbolo": "WIFUSDT",
+     "lado": "long",
+     "entrada": 0.1054,
+     "stop": 0.08328571,
+     "alvo": null,
+     "quantidade": 119.92,
+     "gasto_usdt": 12.6396,
+     "aberta_em": "2026-12-15T00:08:54+00:00"
+    }
+   ],
+   "eventos": [
+    {
+     "quando": "2026-12-13T21:08:39",
+     "acao": "MANTER",
+     "detalhe": "[reversao_6] FLOKIUSDT LONG desde 0.00001605 | agora 0.00001426 | -11.2%"
+    },
+    {
+     "quando": "2026-12-14T21:08:47",
+     "acao": "MANTER",
+     "detalhe": "[reversao_6] BTCUSDT LONG desde 44875.75 | agora 45740.22 | +1.9%"
+    },
+    {
+     "quando": "2026-12-14T21:08:47",
+     "acao": "MANTER",
+     "detalhe": "[reversao_6] ETHUSDT LONG desde 1335.32 | agora 1384.6 | +3.7%"
+    },
+    {
+     "quando": "2026-12-14T21:08:47",
+     "acao": "MANTER",
+     "detalhe": "[reversao_6] BNBUSDT LONG desde 426.47 | agora 435.18 | +2.0%"
+    },
+    {
+     "quando": "2026-12-14T21:08:47",
+     "acao": "MANTER",
+     "detalhe": "[reversao_6] SOLUSDT LONG desde 56.72 | agora 55.88 | -1.5%"
+    },
+    {
+     "quando": "2026-12-14T21:08:47",
+     "acao": "MANTER",
+     "detalhe": "[reversao_6] XRPUSDT LONG desde 0.727 | agora 0.746 | +2.6%"
+    },
+    {
+     "quando": "2026-12-14T21:08:49",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_6] ADAUSDT 143.5 ADA (~16.96 USDT) @ ~0.1182 | stop 0.099171429 | saÃ­da por regra | risco ~2.67 USDT Ã—1.5 | orderId 223192"
+    },
+    {
+     "quando": "2026-12-14T21:08:51",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_6] DOGEUSDT 341.0 DOGE (~15.64 USDT) @ ~0.04587 | stop 0.037997143 | saÃ­da por regra | risco ~2.67 USDT Ã—1.5 | orderId 474210"
+    },
+    {
+     "quando": "2026-12-14T21:08:51",
+     "acao": "MANTER",
+     "detalhe": "[reversao_6] AVAXUSDT LONG desde 5.382 | agora 5.565 | +3.4%"
+    },
+    {
+     "quando": "2026-12-14T21:08:51",
+     "acao": "MANTER",
+     "detalhe": "[reversao_6] LINKUSDT LONG desde 7.197 | agora 6.891 | -4.3%"
+    },
+    {
+     "quando": "2026-12-14T21:08:51",
+     "acao": "MANTER",
+     "detalhe": "[reversao_6] DOTUSDT LONG desde 0.534 | agora 0.542 | +1.5%"
+    },
+    {
+     "quando": "2026-12-14T21:08:51",
+     "acao": "MANTER",
+     "detalhe": "[reversao_6] TRXUSDT LONG desde 0.266 | agora 0.2785 | +4.7%"
+    },
+    {
+     "quando": "2026-12-14T21:08:52",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_6] ATOMUSDT 17.77 ATOM (~16.70 USDT) @ ~0.94 | stop 0.78971429 | saÃ­da por regra | risco ~2.67 USDT Ã—1.5 | orderId 95329"
+    },
+    {
+     "quando": "2026-12-14T21:08:54",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_6] WIFUSDT 119.92 WIF (~12.64 USDT) @ ~0.1054 | stop 0.083285714 | saÃ­da por regra | risco ~2.67 USDT Ã—1.5 | orderId 172949"
+    },
+    {
+     "quando": "2026-12-14T21:08:55",
+     "acao": "MANTER",
+     "detalhe": "[reversao_6] FLOKIUSDT LONG desde 0.00001605 | agora 0.00001358 | -15.4%"
+    }
+   ],
+   "ranking": 24
   },
   {
    "chave": "reversao_2",
@@ -1857,16 +2207,16 @@
    "apelido": "Clássica",
    "time": "reversao",
    "cor": "#60a5fa",
-   "equity": 364.16,
+   "equity": 354.48,
    "cota_inicial": 400.0,
-   "retorno_pct": -8.96,
-   "sharpe": -2.9,
+   "retorno_pct": -11.38,
+   "sharpe": -3.62,
    "max_dd": 13.67,
    "status": "pressionada",
-   "vida": 68.3,
+   "vida": 62.9,
    "morta": false,
    "geracao": 1,
-   "aberturas": 40,
+   "aberturas": 41,
    "vitorias": 4,
    "derrotas": 19,
    "pnl": -42.63,
@@ -1899,7 +2249,8 @@
     358.48,
     361.47,
     361.81,
-    364.16
+    364.16,
+    354.48
    ],
    "posicoes": [
     {
@@ -2071,324 +2422,93 @@
      "quantidade": 116.19,
      "gasto_usdt": 13.4897,
      "aberta_em": "2026-12-12T00:08:26+00:00"
+    },
+    {
+     "simbolo": "NEARUSDT",
+     "lado": "long",
+     "entrada": 2.3,
+     "stop": 1.66914286,
+     "alvo": null,
+     "quantidade": 4.2,
+     "gasto_usdt": 9.66,
+     "aberta_em": "2026-12-15T00:08:37+00:00"
     }
    ],
    "eventos": [
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:35",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] BNBUSDT LONG desde 426.82 | agora 449.19 | +5.2%"
+     "detalhe": "[reversao_2] BNBUSDT LONG desde 426.82 | agora 435.18 | +2.0%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:35",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] SOLUSDT LONG desde 56.66 | agora 57.47 | +1.4%"
+     "detalhe": "[reversao_2] SOLUSDT LONG desde 56.66 | agora 55.88 | -1.4%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:35",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] XRPUSDT LONG desde 0.7242 | agora 0.7858 | +8.5%"
+     "detalhe": "[reversao_2] XRPUSDT LONG desde 0.7242 | agora 0.746 | +3.0%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:35",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] ADAUSDT LONG desde 0.1229 | agora 0.1237 | +0.7%"
+     "detalhe": "[reversao_2] ADAUSDT LONG desde 0.1229 | agora 0.1177 | -4.2%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:35",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] DOGEUSDT LONG desde 0.04476 | agora 0.04789 | +7.0%"
+     "detalhe": "[reversao_2] DOGEUSDT LONG desde 0.04476 | agora 0.0458 | +2.3%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:35",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] AVAXUSDT LONG desde 5.387 | agora 5.749 | +6.7%"
+     "detalhe": "[reversao_2] AVAXUSDT LONG desde 5.387 | agora 5.565 | +3.3%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:35",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] LINKUSDT LONG desde 7.421 | agora 7.21 | -2.8%"
+     "detalhe": "[reversao_2] LINKUSDT LONG desde 7.421 | agora 6.891 | -7.1%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:35",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] DOTUSDT LONG desde 0.513 | agora 0.556 | +8.4%"
+     "detalhe": "[reversao_2] DOTUSDT LONG desde 0.513 | agora 0.542 | +5.7%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:35",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] TRXUSDT LONG desde 0.2657 | agora 0.2765 | +4.1%"
+     "detalhe": "[reversao_2] TRXUSDT LONG desde 0.2657 | agora 0.2785 | +4.8%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:35",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] ATOMUSDT LONG desde 0.937 | agora 0.976 | +4.2%"
+     "detalhe": "[reversao_2] ATOMUSDT LONG desde 0.937 | agora 0.94 | +0.3%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:37",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_2] NEARUSDT 4.2 NEAR (~9.66 USDT) @ ~2.3 | stop 1.6691429 | saÃ­da por regra | risco ~2.66 USDT Ã—1.5 | orderId 513333"
+    },
+    {
+     "quando": "2026-12-14T21:08:37",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] UNIUSDT LONG desde 3.761 | agora 3.96 | +5.3%"
+     "detalhe": "[reversao_2] UNIUSDT LONG desde 3.761 | agora 3.797 | +1.0%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:37",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] SHIBUSDT LONG desde 0.00000306 | agora 0.00000326 | +6.5%"
+     "detalhe": "[reversao_2] SHIBUSDT LONG desde 0.00000306 | agora 0.00000315 | +2.9%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:37",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] WIFUSDT LONG desde 0.1161 | agora 0.1128 | -2.8%"
+     "detalhe": "[reversao_2] WIFUSDT LONG desde 0.1161 | agora 0.1056 | -9.0%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:38",
      "acao": "MANTER",
-     "detalhe": "[reversao_2] DOGSUSDT LONG desde 0.00002471 | agora 0.00002031 | -17.8%"
-    },
-    {
-     "quando": "2026-12-13T21:08:38",
-     "acao": "MANTER",
-     "detalhe": "[reversao_2] FLOKIUSDT LONG desde 0.00001605 | agora 0.00001426 | -11.2%"
-    }
-   ],
-   "ranking": 24
-  },
-  {
-   "chave": "reversao_6",
-   "nome": "Reversão à Média Precisa",
-   "apelido": "Precisa",
-   "time": "reversao",
-   "cor": "#60a5fa",
-   "equity": 362.19,
-   "cota_inicial": 400.0,
-   "retorno_pct": -9.45,
-   "sharpe": -3.51,
-   "max_dd": 12.94,
-   "status": "pressionada",
-   "vida": 69.5,
-   "morta": false,
-   "geracao": 1,
-   "aberturas": 33,
-   "vitorias": 4,
-   "derrotas": 18,
-   "pnl": -41.84,
-   "historico": [
-    400.36,
-    398.21,
-    402.04,
-    396.99,
-    392.82,
-    372.82,
-    374.75,
-    376.96,
-    381.26,
-    374.11,
-    380.24,
-    383.61,
-    386.4,
-    380.82,
-    381.32,
-    385.15,
-    385.69,
-    382.91,
-    373.74,
-    352.35,
-    350.01,
-    360.18,
-    360.05,
-    360.69,
-    365.69,
-    358.91,
-    360.06,
-    360.45,
-    362.19
-   ],
-   "posicoes": [
-    {
-     "simbolo": "FLOKIUSDT",
-     "lado": "long",
-     "entrada": 1.605e-05,
-     "stop": 1.338e-05,
-     "alvo": null,
-     "quantidade": 1044859.0,
-     "gasto_usdt": 16.77,
-     "aberta_em": "2026-11-22T00:10:03+00:00"
-    },
-    {
-     "simbolo": "DOGSUSDT",
-     "lado": "long",
-     "entrada": 2.393e-05,
-     "stop": 1.973e-05,
-     "alvo": null,
-     "quantidade": 666527.0,
-     "gasto_usdt": 15.95,
-     "aberta_em": "2026-11-25T00:08:45+00:00"
-    },
-    {
-     "simbolo": "BTCUSDT",
-     "lado": "long",
-     "entrada": 44875.75,
-     "stop": 37597.37571429,
-     "alvo": null,
-     "quantidade": 0.00033,
-     "gasto_usdt": 14.809,
-     "aberta_em": "2026-12-05T00:10:07+00:00"
-    },
-    {
-     "simbolo": "XRPUSDT",
-     "lado": "long",
-     "entrada": 0.727,
-     "stop": 0.60734286,
-     "alvo": null,
-     "quantidade": 20.8,
-     "gasto_usdt": 15.1216,
-     "aberta_em": "2026-12-05T00:10:10+00:00"
-    },
-    {
-     "simbolo": "TRXUSDT",
-     "lado": "long",
-     "entrada": 0.266,
-     "stop": 0.25144286,
-     "alvo": null,
-     "quantidade": 180.4,
-     "gasto_usdt": 47.9864,
-     "aberta_em": "2026-12-05T00:10:17+00:00"
-    },
-    {
-     "simbolo": "ETHUSDT",
-     "lado": "long",
-     "entrada": 1335.32,
-     "stop": 1101.96428571,
-     "alvo": null,
-     "quantidade": 0.0114,
-     "gasto_usdt": 15.2226,
-     "aberta_em": "2026-12-06T00:10:14+00:00"
-    },
-    {
-     "simbolo": "BNBUSDT",
-     "lado": "long",
-     "entrada": 426.47,
-     "stop": 357.42857143,
-     "alvo": null,
-     "quantidade": 0.038,
-     "gasto_usdt": 16.2059,
-     "aberta_em": "2026-12-06T00:10:17+00:00"
-    },
-    {
-     "simbolo": "SOLUSDT",
-     "lado": "long",
-     "entrada": 56.72,
-     "stop": 46.17,
-     "alvo": null,
-     "quantidade": 0.25,
-     "gasto_usdt": 14.18,
-     "aberta_em": "2026-12-06T00:10:19+00:00"
-    },
-    {
-     "simbolo": "AVAXUSDT",
-     "lado": "long",
-     "entrada": 5.382,
-     "stop": 4.46228571,
-     "alvo": null,
-     "quantidade": 2.92,
-     "gasto_usdt": 15.7154,
-     "aberta_em": "2026-12-06T00:10:22+00:00"
-    },
-    {
-     "simbolo": "LINKUSDT",
-     "lado": "long",
-     "entrada": 7.197,
-     "stop": 6.008,
-     "alvo": null,
-     "quantidade": 2.29,
-     "gasto_usdt": 16.4811,
-     "aberta_em": "2026-12-11T00:08:53+00:00"
-    },
-    {
-     "simbolo": "DOTUSDT",
-     "lado": "long",
-     "entrada": 0.534,
-     "stop": 0.43657143,
-     "alvo": null,
-     "quantidade": 27.62,
-     "gasto_usdt": 14.7491,
-     "aberta_em": "2026-12-11T00:08:55+00:00"
-    }
-   ],
-   "eventos": [
-    {
-     "quando": "2026-12-12T21:08:31",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] DOTUSDT LONG desde 0.534 | agora 0.539 | +0.9%"
-    },
-    {
-     "quando": "2026-12-12T21:08:31",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] TRXUSDT LONG desde 0.266 | agora 0.2728 | +2.6%"
-    },
-    {
-     "quando": "2026-12-12T21:08:31",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] DOGSUSDT LONG desde 0.00002393 | agora 0.0000206 | -13.9%"
-    },
-    {
-     "quando": "2026-12-12T21:08:31",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] FLOKIUSDT LONG desde 0.00001605 | agora 0.00001411 | -12.1%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] BTCUSDT LONG desde 44875.75 | agora 47601.21 | +6.1%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] ETHUSDT LONG desde 1335.32 | agora 1469.86 | +10.1%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] BNBUSDT LONG desde 426.47 | agora 449.19 | +5.3%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] SOLUSDT LONG desde 56.72 | agora 57.47 | +1.3%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] XRPUSDT LONG desde 0.727 | agora 0.7858 | +8.1%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] AVAXUSDT LONG desde 5.382 | agora 5.749 | +6.8%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] LINKUSDT LONG desde 7.197 | agora 7.21 | +0.2%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] DOTUSDT LONG desde 0.534 | agora 0.556 | +4.1%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] TRXUSDT LONG desde 0.266 | agora 0.2765 | +3.9%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] DOGSUSDT LONG desde 0.00002393 | agora 0.00002031 | -15.1%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_6] FLOKIUSDT LONG desde 0.00001605 | agora 0.00001426 | -11.2%"
+     "detalhe": "[reversao_2] FLOKIUSDT LONG desde 0.00001605 | agora 0.00001358 | -15.4%"
     }
    ],
    "ranking": 25
@@ -2399,16 +2519,16 @@
    "apelido": "Rápida",
    "time": "reversao",
    "cor": "#60a5fa",
-   "equity": 361.16,
+   "equity": 351.56,
    "cota_inicial": 400.0,
-   "retorno_pct": -9.71,
-   "sharpe": -3.02,
+   "retorno_pct": -12.11,
+   "sharpe": -3.71,
    "max_dd": 14.36,
    "status": "pressionada",
-   "vida": 69.0,
+   "vida": 63.7,
    "morta": false,
    "geracao": 1,
-   "aberturas": 41,
+   "aberturas": 42,
    "vitorias": 4,
    "derrotas": 20,
    "pnl": -45.25,
@@ -2441,7 +2561,8 @@
     355.53,
     358.51,
     358.84,
-    361.16
+    361.16,
+    351.56
    ],
    "posicoes": [
     {
@@ -2613,86 +2734,510 @@
      "quantidade": 115.24,
      "gasto_usdt": 13.3794,
      "aberta_em": "2026-12-12T00:08:30+00:00"
+    },
+    {
+     "simbolo": "NEARUSDT",
+     "lado": "long",
+     "entrada": 2.3,
+     "stop": 1.66914286,
+     "alvo": null,
+     "quantidade": 4.1,
+     "gasto_usdt": 9.43,
+     "aberta_em": "2026-12-15T00:08:42+00:00"
     }
    ],
    "eventos": [
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:41",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] BNBUSDT LONG desde 427.05 | agora 449.19 | +5.2%"
+     "detalhe": "[reversao_4] BNBUSDT LONG desde 427.05 | agora 435.18 | +1.9%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:41",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] SOLUSDT LONG desde 56.51 | agora 57.47 | +1.7%"
+     "detalhe": "[reversao_4] SOLUSDT LONG desde 56.51 | agora 55.88 | -1.1%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:41",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] XRPUSDT LONG desde 0.7383 | agora 0.7858 | +6.4%"
+     "detalhe": "[reversao_4] XRPUSDT LONG desde 0.7383 | agora 0.746 | +1.0%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:41",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] ADAUSDT LONG desde 0.1229 | agora 0.1237 | +0.7%"
+     "detalhe": "[reversao_4] ADAUSDT LONG desde 0.1229 | agora 0.1177 | -4.2%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:41",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] DOGEUSDT LONG desde 0.0448 | agora 0.04789 | +6.9%"
+     "detalhe": "[reversao_4] DOGEUSDT LONG desde 0.0448 | agora 0.0458 | +2.2%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:41",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] AVAXUSDT LONG desde 5.388 | agora 5.749 | +6.7%"
+     "detalhe": "[reversao_4] AVAXUSDT LONG desde 5.388 | agora 5.565 | +3.3%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:41",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] LINKUSDT LONG desde 7.421 | agora 7.21 | -2.8%"
+     "detalhe": "[reversao_4] LINKUSDT LONG desde 7.421 | agora 6.891 | -7.1%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:41",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] DOTUSDT LONG desde 0.513 | agora 0.556 | +8.4%"
+     "detalhe": "[reversao_4] DOTUSDT LONG desde 0.513 | agora 0.542 | +5.7%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:41",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] TRXUSDT LONG desde 0.2658 | agora 0.2765 | +4.0%"
+     "detalhe": "[reversao_4] TRXUSDT LONG desde 0.2658 | agora 0.2785 | +4.8%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:41",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] ATOMUSDT LONG desde 0.94 | agora 0.976 | +3.8%"
+     "detalhe": "[reversao_4] ATOMUSDT LONG desde 0.94 | agora 0.94 | +0.0%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_4] UNIUSDT LONG desde 3.76 | agora 3.96 | +5.3%"
+     "quando": "2026-12-14T21:08:42",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_4] NEARUSDT 4.1 NEAR (~9.43 USDT) @ ~2.3 | stop 1.6691429 | saÃ­da por regra | risco ~2.64 USDT Ã—1.5 | orderId 513336"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:42",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] SHIBUSDT LONG desde 0.00000306 | agora 0.00000326 | +6.5%"
+     "detalhe": "[reversao_4] UNIUSDT LONG desde 3.76 | agora 3.797 | +1.0%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:42",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] WIFUSDT LONG desde 0.1161 | agora 0.1128 | -2.8%"
+     "detalhe": "[reversao_4] SHIBUSDT LONG desde 0.00000306 | agora 0.00000315 | +2.9%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:42",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] DOGSUSDT LONG desde 0.0000247 | agora 0.00002031 | -17.8%"
+     "detalhe": "[reversao_4] WIFUSDT LONG desde 0.1161 | agora 0.1056 | -9.0%"
     },
     {
-     "quando": "2026-12-13T21:08:39",
+     "quando": "2026-12-14T21:08:44",
      "acao": "MANTER",
-     "detalhe": "[reversao_4] FLOKIUSDT LONG desde 0.00001604 | agora 0.00001426 | -11.1%"
+     "detalhe": "[reversao_4] FLOKIUSDT LONG desde 0.00001604 | agora 0.00001358 | -15.3%"
     }
    ],
    "ranking": 26
+  },
+  {
+   "chave": "veloz_3",
+   "nome": "Veloz (4h) Momentum 4h",
+   "apelido": "Momentum 4h",
+   "time": "veloz",
+   "cor": "#a78bfa",
+   "equity": 344.99,
+   "cota_inicial": 400.0,
+   "retorno_pct": -13.75,
+   "sharpe": -8.68,
+   "max_dd": 13.76,
+   "status": "confiante",
+   "vida": 70.4,
+   "morta": false,
+   "geracao": 1,
+   "aberturas": 47,
+   "vitorias": 3,
+   "derrotas": 42,
+   "pnl": -55.11,
+   "historico": [
+    400.0,
+    400.0,
+    400.05,
+    399.65,
+    398.94,
+    398.94,
+    398.94,
+    398.94,
+    398.94,
+    398.94,
+    398.82,
+    398.84,
+    397.85,
+    391.86,
+    391.05,
+    391.41,
+    386.65,
+    381.0,
+    361.9,
+    350.99,
+    350.99,
+    350.99,
+    350.99,
+    350.99,
+    349.72,
+    349.03,
+    350.08,
+    349.92,
+    348.32,
+    344.99
+   ],
+   "posicoes": [
+    {
+     "simbolo": "DOTUSDT",
+     "lado": "long",
+     "entrada": 0.547,
+     "stop": 0.51628571,
+     "alvo": 0.61142857,
+     "quantidade": 27.55,
+     "gasto_usdt": 15.0699,
+     "aberta_em": "2026-12-11T12:08:31+00:00"
+    },
+    {
+     "simbolo": "LTCUSDT",
+     "lado": "long",
+     "entrada": 39.14,
+     "stop": 37.41428571,
+     "alvo": 42.89142857,
+     "quantidade": 0.476,
+     "gasto_usdt": 18.6306,
+     "aberta_em": "2026-12-14T12:09:01+00:00"
+    }
+   ],
+   "eventos": [
+    {
+     "quando": "2026-12-14T13:08:38",
+     "acao": "MANTER",
+     "detalhe": "[veloz_3] XRPUSDT LONG desde 0.7867 | agora 0.7741 | -1.6%"
+    },
+    {
+     "quando": "2026-12-14T13:08:38",
+     "acao": "MANTER",
+     "detalhe": "[veloz_3] DOTUSDT LONG desde 0.547 | agora 0.558 | +2.0%"
+    },
+    {
+     "quando": "2026-12-14T13:08:38",
+     "acao": "MANTER",
+     "detalhe": "[veloz_3] LTCUSDT LONG desde 39.14 | agora 39.96 | +2.1%"
+    },
+    {
+     "quando": "2026-12-14T13:08:40",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_3] TRXUSDT 297.2 TRX @ ~0.2791 â€” alvo atingido (0.28) | P&L +1.87 USDT | orderId 90007"
+    },
+    {
+     "quando": "2026-12-14T13:08:40",
+     "acao": "MANTER",
+     "detalhe": "[veloz_3] UNIUSDT LONG desde 4.003 | agora 3.986 | -0.4%"
+    },
+    {
+     "quando": "2026-12-14T13:08:40",
+     "acao": "MANTER",
+     "detalhe": "[veloz_3] SHIBUSDT LONG desde 0.00000334 | agora 0.00000326 | -2.4%"
+    },
+    {
+     "quando": "2026-12-14T17:08:41",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_3] BNBUSDT 0.072 BNB @ ~444.25 â€” regra de saÃ­da | P&L -0.50 USDT | orderId 2315216"
+    },
+    {
+     "quando": "2026-12-14T17:08:43",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_3] XRPUSDT 47.2 XRP @ ~0.7679 â€” stop atingido (0.77) | P&L -0.93 USDT | orderId 737407"
+    },
+    {
+     "quando": "2026-12-14T17:08:43",
+     "acao": "MANTER",
+     "detalhe": "[veloz_3] DOTUSDT LONG desde 0.547 | agora 0.543 | -0.7%"
+    },
+    {
+     "quando": "2026-12-14T17:08:43",
+     "acao": "MANTER",
+     "detalhe": "[veloz_3] LTCUSDT LONG desde 39.14 | agora 40.55 | +3.6%"
+    },
+    {
+     "quando": "2026-12-14T17:08:43",
+     "acao": "MANTER",
+     "detalhe": "[veloz_3] UNIUSDT LONG desde 4.003 | agora 3.919 | -2.1%"
+    },
+    {
+     "quando": "2026-12-14T17:08:46",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_3] SHIBUSDT 8961077.0 SHIB @ ~0.0000032 â€” regra de saÃ­da | P&L -1.34 USDT | orderId 31371"
+    },
+    {
+     "quando": "2026-12-14T21:09:06",
+     "acao": "MANTER",
+     "detalhe": "[veloz_3] DOTUSDT LONG desde 0.547 | agora 0.542 | -0.9%"
+    },
+    {
+     "quando": "2026-12-14T21:09:06",
+     "acao": "MANTER",
+     "detalhe": "[veloz_3] LTCUSDT LONG desde 39.14 | agora 39.63 | +1.3%"
+    },
+    {
+     "quando": "2026-12-14T21:09:08",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_3] UNIUSDT 4.65 UNI @ ~3.797 â€” stop atingido (3.83) | P&L -0.91 USDT | orderId 447271"
+    }
+   ],
+   "ranking": 27
+  },
+  {
+   "chave": "reversao_1",
+   "nome": "Reversão à Média Cirúrgica",
+   "apelido": "Cirúrgica",
+   "time": "reversao",
+   "cor": "#60a5fa",
+   "equity": 344.27,
+   "cota_inicial": 400.0,
+   "retorno_pct": -13.93,
+   "sharpe": -4.64,
+   "max_dd": 15.94,
+   "status": "pressionada",
+   "vida": 64.5,
+   "morta": false,
+   "geracao": 1,
+   "aberturas": 37,
+   "vitorias": 4,
+   "derrotas": 20,
+   "pnl": -59.48,
+   "historico": [
+    400.54,
+    398.39,
+    402.22,
+    397.13,
+    392.96,
+    372.95,
+    374.87,
+    377.08,
+    381.38,
+    374.23,
+    380.36,
+    383.74,
+    386.52,
+    380.95,
+    381.44,
+    385.28,
+    385.82,
+    383.04,
+    373.73,
+    344.28,
+    338.1,
+    345.92,
+    346.02,
+    346.76,
+    351.03,
+    345.56,
+    346.0,
+    347.15,
+    348.89,
+    344.27
+   ],
+   "posicoes": [
+    {
+     "simbolo": "BTCUSDT",
+     "lado": "long",
+     "entrada": 44718.11,
+     "stop": 37597.37571429,
+     "alvo": null,
+     "quantidade": 0.00034,
+     "gasto_usdt": 15.2042,
+     "aberta_em": "2026-12-05T00:08:25+00:00"
+    },
+    {
+     "simbolo": "XRPUSDT",
+     "lado": "long",
+     "entrada": 0.7239,
+     "stop": 0.60734286,
+     "alvo": null,
+     "quantidade": 20.9,
+     "gasto_usdt": 15.1295,
+     "aberta_em": "2026-12-05T00:08:28+00:00"
+    },
+    {
+     "simbolo": "TRXUSDT",
+     "lado": "long",
+     "entrada": 0.2658,
+     "stop": 0.25144286,
+     "alvo": null,
+     "quantidade": 180.5,
+     "gasto_usdt": 47.9769,
+     "aberta_em": "2026-12-05T00:08:35+00:00"
+    },
+    {
+     "simbolo": "ETHUSDT",
+     "lado": "long",
+     "entrada": 1335.24,
+     "stop": 1101.96428571,
+     "alvo": null,
+     "quantidade": 0.0112,
+     "gasto_usdt": 14.9547,
+     "aberta_em": "2026-12-06T00:08:38+00:00"
+    },
+    {
+     "simbolo": "BNBUSDT",
+     "lado": "long",
+     "entrada": 426.82,
+     "stop": 357.42857143,
+     "alvo": null,
+     "quantidade": 0.037,
+     "gasto_usdt": 15.7923,
+     "aberta_em": "2026-12-06T00:08:41+00:00"
+    },
+    {
+     "simbolo": "SOLUSDT",
+     "lado": "long",
+     "entrada": 56.78,
+     "stop": 46.17,
+     "alvo": null,
+     "quantidade": 0.244,
+     "gasto_usdt": 13.8543,
+     "aberta_em": "2026-12-06T00:08:43+00:00"
+    },
+    {
+     "simbolo": "AVAXUSDT",
+     "lado": "long",
+     "entrada": 5.383,
+     "stop": 4.46228571,
+     "alvo": null,
+     "quantidade": 2.84,
+     "gasto_usdt": 15.2877,
+     "aberta_em": "2026-12-06T00:08:45+00:00"
+    },
+    {
+     "simbolo": "LINKUSDT",
+     "lado": "long",
+     "entrada": 7.195,
+     "stop": 6.008,
+     "alvo": null,
+     "quantidade": 2.21,
+     "gasto_usdt": 15.9009,
+     "aberta_em": "2026-12-11T00:08:46+00:00"
+    },
+    {
+     "simbolo": "DOTUSDT",
+     "lado": "long",
+     "entrada": 0.534,
+     "stop": 0.43657143,
+     "alvo": null,
+     "quantidade": 26.59,
+     "gasto_usdt": 14.1991,
+     "aberta_em": "2026-12-11T00:08:47+00:00"
+    },
+    {
+     "simbolo": "ADAUSDT",
+     "lado": "long",
+     "entrada": 0.1182,
+     "stop": 0.09917143,
+     "alvo": null,
+     "quantidade": 138.7,
+     "gasto_usdt": 16.3943,
+     "aberta_em": "2026-12-15T00:08:31+00:00"
+    },
+    {
+     "simbolo": "DOGEUSDT",
+     "lado": "long",
+     "entrada": 0.04586,
+     "stop": 0.03799714,
+     "alvo": null,
+     "quantidade": 330.0,
+     "gasto_usdt": 15.1338,
+     "aberta_em": "2026-12-15T00:08:32+00:00"
+    },
+    {
+     "simbolo": "ATOMUSDT",
+     "lado": "long",
+     "entrada": 0.94,
+     "stop": 0.78971429,
+     "alvo": null,
+     "quantidade": 17.18,
+     "gasto_usdt": 16.1492,
+     "aberta_em": "2026-12-15T00:08:34+00:00"
+    },
+    {
+     "simbolo": "WIFUSDT",
+     "lado": "long",
+     "entrada": 0.1053,
+     "stop": 0.08328571,
+     "alvo": null,
+     "quantidade": 116.04,
+     "gasto_usdt": 12.219,
+     "aberta_em": "2026-12-15T00:08:35+00:00"
+    }
+   ],
+   "eventos": [
+    {
+     "quando": "2026-12-13T21:08:38",
+     "acao": "MANTER",
+     "detalhe": "[reversao_1] DOTUSDT LONG desde 0.534 | agora 0.556 | +4.1%"
+    },
+    {
+     "quando": "2026-12-13T21:08:38",
+     "acao": "MANTER",
+     "detalhe": "[reversao_1] TRXUSDT LONG desde 0.2658 | agora 0.2765 | +4.0%"
+    },
+    {
+     "quando": "2026-12-14T21:08:29",
+     "acao": "MANTER",
+     "detalhe": "[reversao_1] BTCUSDT LONG desde 44718.11 | agora 45740.22 | +2.3%"
+    },
+    {
+     "quando": "2026-12-14T21:08:29",
+     "acao": "MANTER",
+     "detalhe": "[reversao_1] ETHUSDT LONG desde 1335.24 | agora 1384.6 | +3.7%"
+    },
+    {
+     "quando": "2026-12-14T21:08:29",
+     "acao": "MANTER",
+     "detalhe": "[reversao_1] BNBUSDT LONG desde 426.82 | agora 435.18 | +2.0%"
+    },
+    {
+     "quando": "2026-12-14T21:08:29",
+     "acao": "MANTER",
+     "detalhe": "[reversao_1] SOLUSDT LONG desde 56.78 | agora 55.88 | -1.6%"
+    },
+    {
+     "quando": "2026-12-14T21:08:29",
+     "acao": "MANTER",
+     "detalhe": "[reversao_1] XRPUSDT LONG desde 0.7239 | agora 0.746 | +3.1%"
+    },
+    {
+     "quando": "2026-12-14T21:08:31",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_1] ADAUSDT 138.7 ADA (~16.39 USDT) @ ~0.1182 | stop 0.099171429 | saÃ­da por regra | risco ~2.58 USDT Ã—1.5 | orderId 223184"
+    },
+    {
+     "quando": "2026-12-14T21:08:32",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_1] DOGEUSDT 330.0 DOGE (~15.13 USDT) @ ~0.04586 | stop 0.037997143 | saÃ­da por regra | risco ~2.58 USDT Ã—1.5 | orderId 474203"
+    },
+    {
+     "quando": "2026-12-14T21:08:32",
+     "acao": "MANTER",
+     "detalhe": "[reversao_1] AVAXUSDT LONG desde 5.383 | agora 5.565 | +3.4%"
+    },
+    {
+     "quando": "2026-12-14T21:08:32",
+     "acao": "MANTER",
+     "detalhe": "[reversao_1] LINKUSDT LONG desde 7.195 | agora 6.891 | -4.2%"
+    },
+    {
+     "quando": "2026-12-14T21:08:32",
+     "acao": "MANTER",
+     "detalhe": "[reversao_1] DOTUSDT LONG desde 0.534 | agora 0.542 | +1.5%"
+    },
+    {
+     "quando": "2026-12-14T21:08:32",
+     "acao": "MANTER",
+     "detalhe": "[reversao_1] TRXUSDT LONG desde 0.2658 | agora 0.2785 | +4.8%"
+    },
+    {
+     "quando": "2026-12-14T21:08:34",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_1] ATOMUSDT 17.18 ATOM (~16.15 USDT) @ ~0.94 | stop 0.78971429 | saÃ­da por regra | risco ~2.58 USDT Ã—1.5 | orderId 95327"
+    },
+    {
+     "quando": "2026-12-14T21:08:35",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_1] WIFUSDT 116.04 WIF (~12.22 USDT) @ ~0.1053 | stop 0.083285714 | saÃ­da por regra | risco ~2.58 USDT Ã—1.5 | orderId 172943"
+    }
+   ],
+   "ranking": 28
   },
   {
    "chave": "reversao_3",
@@ -2700,16 +3245,16 @@
    "apelido": "Agressiva",
    "time": "reversao",
    "cor": "#60a5fa",
-   "equity": 350.15,
+   "equity": 340.9,
    "cota_inicial": 400.0,
-   "retorno_pct": -12.46,
-   "sharpe": -3.32,
+   "retorno_pct": -14.78,
+   "sharpe": -3.91,
    "max_dd": 17.34,
    "status": "pressionada",
-   "vida": 67.0,
+   "vida": 61.7,
    "morta": false,
    "geracao": 1,
-   "aberturas": 44,
+   "aberturas": 45,
    "vitorias": 4,
    "derrotas": 23,
    "pnl": -56.42,
@@ -2742,7 +3287,8 @@
     344.91,
     347.67,
     347.94,
-    350.15
+    350.15,
+    340.9
    ],
    "posicoes": [
     {
@@ -2914,465 +3460,93 @@
      "quantidade": 111.8,
      "gasto_usdt": 12.98,
      "aberta_em": "2026-12-12T00:08:28+00:00"
+    },
+    {
+     "simbolo": "NEARUSDT",
+     "lado": "long",
+     "entrada": 2.3,
+     "stop": 1.66914286,
+     "alvo": null,
+     "quantidade": 4.0,
+     "gasto_usdt": 9.2,
+     "aberta_em": "2026-12-15T00:08:40+00:00"
     }
    ],
    "eventos": [
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:38",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] ETHUSDT LONG desde 1337.76 | agora 1469.86 | +9.9%"
+     "detalhe": "[reversao_3] BNBUSDT LONG desde 427.23 | agora 435.18 | +1.9%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:38",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] BNBUSDT LONG desde 427.23 | agora 449.19 | +5.1%"
+     "detalhe": "[reversao_3] SOLUSDT LONG desde 56.52 | agora 55.88 | -1.1%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:38",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] SOLUSDT LONG desde 56.52 | agora 57.47 | +1.7%"
+     "detalhe": "[reversao_3] XRPUSDT LONG desde 0.7233 | agora 0.746 | +3.1%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:38",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] XRPUSDT LONG desde 0.7233 | agora 0.7858 | +8.6%"
+     "detalhe": "[reversao_3] ADAUSDT LONG desde 0.123 | agora 0.1177 | -4.3%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:38",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] ADAUSDT LONG desde 0.123 | agora 0.1237 | +0.6%"
+     "detalhe": "[reversao_3] DOGEUSDT LONG desde 0.04617 | agora 0.0458 | -0.8%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:38",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] DOGEUSDT LONG desde 0.04617 | agora 0.04789 | +3.7%"
+     "detalhe": "[reversao_3] AVAXUSDT LONG desde 5.385 | agora 5.565 | +3.3%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:38",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] AVAXUSDT LONG desde 5.385 | agora 5.749 | +6.8%"
+     "detalhe": "[reversao_3] LINKUSDT LONG desde 7.302 | agora 6.891 | -5.6%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:38",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] LINKUSDT LONG desde 7.302 | agora 7.21 | -1.3%"
+     "detalhe": "[reversao_3] DOTUSDT LONG desde 0.513 | agora 0.542 | +5.7%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:38",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] DOTUSDT LONG desde 0.513 | agora 0.556 | +8.4%"
+     "detalhe": "[reversao_3] TRXUSDT LONG desde 0.2553 | agora 0.2785 | +9.1%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:38",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] TRXUSDT LONG desde 0.2553 | agora 0.2765 | +8.3%"
+     "detalhe": "[reversao_3] ATOMUSDT LONG desde 0.994 | agora 0.94 | -5.4%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:40",
+     "acao": "ORDEM LONG",
+     "detalhe": "[reversao_3] NEARUSDT 4.0 NEAR (~9.20 USDT) @ ~2.3 | stop 1.6691429 | saÃ­da por regra | risco ~2.56 USDT Ã—1.5 | orderId 513335"
+    },
+    {
+     "quando": "2026-12-14T21:08:40",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] ATOMUSDT LONG desde 0.994 | agora 0.976 | -1.8%"
+     "detalhe": "[reversao_3] UNIUSDT LONG desde 3.76 | agora 3.797 | +1.0%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:40",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] UNIUSDT LONG desde 3.76 | agora 3.96 | +5.3%"
+     "detalhe": "[reversao_3] SHIBUSDT LONG desde 0.00000306 | agora 0.00000315 | +2.9%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:40",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] SHIBUSDT LONG desde 0.00000306 | agora 0.00000326 | +6.5%"
+     "detalhe": "[reversao_3] WIFUSDT LONG desde 0.1161 | agora 0.1056 | -9.0%"
     },
     {
-     "quando": "2026-12-13T21:08:38",
+     "quando": "2026-12-14T21:08:41",
      "acao": "MANTER",
-     "detalhe": "[reversao_3] WIFUSDT LONG desde 0.1161 | agora 0.1128 | -2.8%"
-    },
-    {
-     "quando": "2026-12-13T21:08:39",
-     "acao": "MANTER",
-     "detalhe": "[reversao_3] FLOKIUSDT LONG desde 0.00001604 | agora 0.00001426 | -11.1%"
-    }
-   ],
-   "ranking": 27
-  },
-  {
-   "chave": "reversao_1",
-   "nome": "Reversão à Média Cirúrgica",
-   "apelido": "Cirúrgica",
-   "time": "reversao",
-   "cor": "#60a5fa",
-   "equity": 348.89,
-   "cota_inicial": 400.0,
-   "retorno_pct": -12.78,
-   "sharpe": -4.3,
-   "max_dd": 15.94,
-   "status": "pressionada",
-   "vida": 67.1,
-   "morta": false,
-   "geracao": 1,
-   "aberturas": 33,
-   "vitorias": 4,
-   "derrotas": 20,
-   "pnl": -59.48,
-   "historico": [
-    400.54,
-    398.39,
-    402.22,
-    397.13,
-    392.96,
-    372.95,
-    374.87,
-    377.08,
-    381.38,
-    374.23,
-    380.36,
-    383.74,
-    386.52,
-    380.95,
-    381.44,
-    385.28,
-    385.82,
-    383.04,
-    373.73,
-    344.28,
-    338.1,
-    345.92,
-    346.02,
-    346.76,
-    351.03,
-    345.56,
-    346.0,
-    347.15,
-    348.89
-   ],
-   "posicoes": [
-    {
-     "simbolo": "BTCUSDT",
-     "lado": "long",
-     "entrada": 44718.11,
-     "stop": 37597.37571429,
-     "alvo": null,
-     "quantidade": 0.00034,
-     "gasto_usdt": 15.2042,
-     "aberta_em": "2026-12-05T00:08:25+00:00"
-    },
-    {
-     "simbolo": "XRPUSDT",
-     "lado": "long",
-     "entrada": 0.7239,
-     "stop": 0.60734286,
-     "alvo": null,
-     "quantidade": 20.9,
-     "gasto_usdt": 15.1295,
-     "aberta_em": "2026-12-05T00:08:28+00:00"
-    },
-    {
-     "simbolo": "TRXUSDT",
-     "lado": "long",
-     "entrada": 0.2658,
-     "stop": 0.25144286,
-     "alvo": null,
-     "quantidade": 180.5,
-     "gasto_usdt": 47.9769,
-     "aberta_em": "2026-12-05T00:08:35+00:00"
-    },
-    {
-     "simbolo": "ETHUSDT",
-     "lado": "long",
-     "entrada": 1335.24,
-     "stop": 1101.96428571,
-     "alvo": null,
-     "quantidade": 0.0112,
-     "gasto_usdt": 14.9547,
-     "aberta_em": "2026-12-06T00:08:38+00:00"
-    },
-    {
-     "simbolo": "BNBUSDT",
-     "lado": "long",
-     "entrada": 426.82,
-     "stop": 357.42857143,
-     "alvo": null,
-     "quantidade": 0.037,
-     "gasto_usdt": 15.7923,
-     "aberta_em": "2026-12-06T00:08:41+00:00"
-    },
-    {
-     "simbolo": "SOLUSDT",
-     "lado": "long",
-     "entrada": 56.78,
-     "stop": 46.17,
-     "alvo": null,
-     "quantidade": 0.244,
-     "gasto_usdt": 13.8543,
-     "aberta_em": "2026-12-06T00:08:43+00:00"
-    },
-    {
-     "simbolo": "AVAXUSDT",
-     "lado": "long",
-     "entrada": 5.383,
-     "stop": 4.46228571,
-     "alvo": null,
-     "quantidade": 2.84,
-     "gasto_usdt": 15.2877,
-     "aberta_em": "2026-12-06T00:08:45+00:00"
-    },
-    {
-     "simbolo": "LINKUSDT",
-     "lado": "long",
-     "entrada": 7.195,
-     "stop": 6.008,
-     "alvo": null,
-     "quantidade": 2.21,
-     "gasto_usdt": 15.9009,
-     "aberta_em": "2026-12-11T00:08:46+00:00"
-    },
-    {
-     "simbolo": "DOTUSDT",
-     "lado": "long",
-     "entrada": 0.534,
-     "stop": 0.43657143,
-     "alvo": null,
-     "quantidade": 26.59,
-     "gasto_usdt": 14.1991,
-     "aberta_em": "2026-12-11T00:08:47+00:00"
-    }
-   ],
-   "eventos": [
-    {
-     "quando": "2026-12-12T21:08:25",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] SOLUSDT LONG desde 56.78 | agora 57.11 | +0.6%"
-    },
-    {
-     "quando": "2026-12-12T21:08:25",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] XRPUSDT LONG desde 0.7239 | agora 0.7776 | +7.4%"
-    },
-    {
-     "quando": "2026-12-12T21:08:25",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] AVAXUSDT LONG desde 5.383 | agora 5.719 | +6.2%"
-    },
-    {
-     "quando": "2026-12-12T21:08:25",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] LINKUSDT LONG desde 7.195 | agora 7.128 | -0.9%"
-    },
-    {
-     "quando": "2026-12-12T21:08:25",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] DOTUSDT LONG desde 0.534 | agora 0.539 | +0.9%"
-    },
-    {
-     "quando": "2026-12-12T21:08:25",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] TRXUSDT LONG desde 0.2658 | agora 0.2728 | +2.6%"
-    },
-    {
-     "quando": "2026-12-13T21:08:38",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] BTCUSDT LONG desde 44718.11 | agora 47601.21 | +6.4%"
-    },
-    {
-     "quando": "2026-12-13T21:08:38",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] ETHUSDT LONG desde 1335.24 | agora 1469.86 | +10.1%"
-    },
-    {
-     "quando": "2026-12-13T21:08:38",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] BNBUSDT LONG desde 426.82 | agora 449.19 | +5.2%"
-    },
-    {
-     "quando": "2026-12-13T21:08:38",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] SOLUSDT LONG desde 56.78 | agora 57.47 | +1.2%"
-    },
-    {
-     "quando": "2026-12-13T21:08:38",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] XRPUSDT LONG desde 0.7239 | agora 0.7858 | +8.6%"
-    },
-    {
-     "quando": "2026-12-13T21:08:38",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] AVAXUSDT LONG desde 5.383 | agora 5.749 | +6.8%"
-    },
-    {
-     "quando": "2026-12-13T21:08:38",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] LINKUSDT LONG desde 7.195 | agora 7.21 | +0.2%"
-    },
-    {
-     "quando": "2026-12-13T21:08:38",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] DOTUSDT LONG desde 0.534 | agora 0.556 | +4.1%"
-    },
-    {
-     "quando": "2026-12-13T21:08:38",
-     "acao": "MANTER",
-     "detalhe": "[reversao_1] TRXUSDT LONG desde 0.2658 | agora 0.2765 | +4.0%"
-    }
-   ],
-   "ranking": 28
-  },
-  {
-   "chave": "veloz_3",
-   "nome": "Veloz (4h) Momentum 4h",
-   "apelido": "Momentum 4h",
-   "time": "veloz",
-   "cor": "#a78bfa",
-   "equity": 346.27,
-   "cota_inicial": 400.0,
-   "retorno_pct": -13.43,
-   "sharpe": -8.27,
-   "max_dd": 12.93,
-   "status": "confiante",
-   "vida": 72.4,
-   "morta": false,
-   "geracao": 1,
-   "aberturas": 47,
-   "vitorias": 3,
-   "derrotas": 41,
-   "pnl": -54.2,
-   "historico": [
-    400.0,
-    400.0,
-    400.05,
-    399.65,
-    398.94,
-    398.94,
-    398.94,
-    398.94,
-    398.94,
-    398.94,
-    398.82,
-    398.84,
-    397.85,
-    391.86,
-    391.05,
-    391.41,
-    386.65,
-    381.0,
-    361.9,
-    350.99,
-    350.99,
-    350.99,
-    350.99,
-    350.99,
-    349.72,
-    349.03,
-    350.08,
-    349.92,
-    348.32
-   ],
-   "posicoes": [
-    {
-     "simbolo": "DOTUSDT",
-     "lado": "long",
-     "entrada": 0.547,
-     "stop": 0.51628571,
-     "alvo": 0.61142857,
-     "quantidade": 27.55,
-     "gasto_usdt": 15.0699,
-     "aberta_em": "2026-12-11T12:08:31+00:00"
-    },
-    {
-     "simbolo": "UNIUSDT",
-     "lado": "long",
-     "entrada": 4.003,
-     "stop": 3.82785714,
-     "alvo": 4.38928571,
-     "quantidade": 4.65,
-     "gasto_usdt": 18.6139,
-     "aberta_em": "2026-12-13T08:08:24+00:00"
-    },
-    {
-     "simbolo": "LTCUSDT",
-     "lado": "long",
-     "entrada": 39.14,
-     "stop": 37.41428571,
-     "alvo": 42.89142857,
-     "quantidade": 0.476,
-     "gasto_usdt": 18.6306,
-     "aberta_em": "2026-12-14T12:09:01+00:00"
-    }
-   ],
-   "eventos": [
-    {
-     "quando": "2026-12-14T09:09:01",
-     "acao": "MANTER",
-     "detalhe": "[veloz_3] UNIUSDT LONG desde 4.003 | agora 4.007 | +0.1%"
-    },
-    {
-     "quando": "2026-12-14T09:09:01",
-     "acao": "MANTER",
-     "detalhe": "[veloz_3] SHIBUSDT LONG desde 0.00000334 | agora 0.00000325 | -2.7%"
-    },
-    {
-     "quando": "2026-12-14T13:08:38",
-     "acao": "MANTER",
-     "detalhe": "[veloz_3] BNBUSDT LONG desde 450.34 | agora 447.51 | -0.6%"
-    },
-    {
-     "quando": "2026-12-14T13:08:38",
-     "acao": "MANTER",
-     "detalhe": "[veloz_3] XRPUSDT LONG desde 0.7867 | agora 0.7741 | -1.6%"
-    },
-    {
-     "quando": "2026-12-14T13:08:38",
-     "acao": "MANTER",
-     "detalhe": "[veloz_3] DOTUSDT LONG desde 0.547 | agora 0.558 | +2.0%"
-    },
-    {
-     "quando": "2026-12-14T13:08:38",
-     "acao": "MANTER",
-     "detalhe": "[veloz_3] LTCUSDT LONG desde 39.14 | agora 39.96 | +2.1%"
-    },
-    {
-     "quando": "2026-12-14T13:08:40",
-     "acao": "FECHOU",
-     "detalhe": "[veloz_3] TRXUSDT 297.2 TRX @ ~0.2791 â€” alvo atingido (0.28) | P&L +1.87 USDT | orderId 90007"
-    },
-    {
-     "quando": "2026-12-14T13:08:40",
-     "acao": "MANTER",
-     "detalhe": "[veloz_3] UNIUSDT LONG desde 4.003 | agora 3.986 | -0.4%"
-    },
-    {
-     "quando": "2026-12-14T13:08:40",
-     "acao": "MANTER",
-     "detalhe": "[veloz_3] SHIBUSDT LONG desde 0.00000334 | agora 0.00000326 | -2.4%"
-    },
-    {
-     "quando": "2026-12-14T17:08:41",
-     "acao": "FECHOU",
-     "detalhe": "[veloz_3] BNBUSDT 0.072 BNB @ ~444.25 â€” regra de saÃ­da | P&L -0.50 USDT | orderId 2315216"
-    },
-    {
-     "quando": "2026-12-14T17:08:43",
-     "acao": "FECHOU",
-     "detalhe": "[veloz_3] XRPUSDT 47.2 XRP @ ~0.7679 â€” stop atingido (0.77) | P&L -0.93 USDT | orderId 737407"
-    },
-    {
-     "quando": "2026-12-14T17:08:43",
-     "acao": "MANTER",
-     "detalhe": "[veloz_3] DOTUSDT LONG desde 0.547 | agora 0.543 | -0.7%"
-    },
-    {
-     "quando": "2026-12-14T17:08:43",
-     "acao": "MANTER",
-     "detalhe": "[veloz_3] LTCUSDT LONG desde 39.14 | agora 40.55 | +3.6%"
-    },
-    {
-     "quando": "2026-12-14T17:08:43",
-     "acao": "MANTER",
-     "detalhe": "[veloz_3] UNIUSDT LONG desde 4.003 | agora 3.919 | -2.1%"
-    },
-    {
-     "quando": "2026-12-14T17:08:46",
-     "acao": "FECHOU",
-     "detalhe": "[veloz_3] SHIBUSDT 8961077.0 SHIB @ ~0.0000032 â€” regra de saÃ­da | P&L -1.34 USDT | orderId 31371"
+     "detalhe": "[reversao_3] FLOKIUSDT LONG desde 0.00001604 | agora 0.00001358 | -15.3%"
     }
    ],
    "ranking": 29
@@ -3383,19 +3557,19 @@
    "apelido": "Grid 4h",
    "time": "veloz",
    "cor": "#a78bfa",
-   "equity": 308.42,
+   "equity": 299.02,
    "cota_inicial": 400.0,
-   "retorno_pct": -22.89,
-   "sharpe": -6.01,
-   "max_dd": 25.29,
+   "retorno_pct": -25.24,
+   "sharpe": -6.4,
+   "max_dd": 25.78,
    "status": "pressionada",
-   "vida": 54.3,
+   "vida": 49.8,
    "morta": false,
    "geracao": 1,
-   "aberturas": 128,
+   "aberturas": 135,
    "vitorias": 50,
-   "derrotas": 70,
-   "pnl": -92.91,
+   "derrotas": 74,
+   "pnl": -98.07,
    "historico": [
     400.15,
     400.12,
@@ -3425,7 +3599,8 @@
     300.99,
     303.86,
     302.76,
-    305.9
+    305.9,
+    299.02
    ],
    "posicoes": [
     {
@@ -3459,46 +3634,6 @@
      "aberta_em": "2026-12-09T12:08:50+00:00"
     },
     {
-     "simbolo": "DOGSUSDT",
-     "lado": "long",
-     "entrada": 2.068e-05,
-     "stop": 1.99e-05,
-     "alvo": null,
-     "quantidade": 297872.0,
-     "gasto_usdt": 6.16,
-     "aberta_em": "2026-12-11T00:09:11+00:00"
-    },
-    {
-     "simbolo": "ATOMUSDT",
-     "lado": "long",
-     "entrada": 0.977,
-     "stop": 0.93696,
-     "alvo": null,
-     "quantidade": 29.35,
-     "gasto_usdt": 28.6749,
-     "aberta_em": "2026-12-14T00:08:45+00:00"
-    },
-    {
-     "simbolo": "NEARUSDT",
-     "lado": "long",
-     "entrada": 2.453,
-     "stop": 2.35296,
-     "alvo": null,
-     "quantidade": 11.7,
-     "gasto_usdt": 28.7001,
-     "aberta_em": "2026-12-14T16:08:43+00:00"
-    },
-    {
-     "simbolo": "WIFUSDT",
-     "lado": "long",
-     "entrada": 0.1117,
-     "stop": 0.106848,
-     "alvo": null,
-     "quantidade": 258.01,
-     "gasto_usdt": 28.8197,
-     "aberta_em": "2026-12-14T16:08:49+00:00"
-    },
-    {
      "simbolo": "ADAUSDT",
      "lado": "long",
      "entrada": 0.1206,
@@ -3507,74 +3642,79 @@
      "quantidade": 239.2,
      "gasto_usdt": 28.8475,
      "aberta_em": "2026-12-14T20:08:49+00:00"
+    },
+    {
+     "simbolo": "BTCUSDT",
+     "lado": "long",
+     "entrada": 45815.94,
+     "stop": 43910.6112,
+     "alvo": null,
+     "quantidade": 0.00061,
+     "gasto_usdt": 27.9477,
+     "aberta_em": "2026-12-15T00:09:09+00:00"
+    },
+    {
+     "simbolo": "ETHUSDT",
+     "lado": "long",
+     "entrada": 1386.73,
+     "stop": 1329.216,
+     "alvo": null,
+     "quantidade": 0.0202,
+     "gasto_usdt": 28.0119,
+     "aberta_em": "2026-12-15T00:09:11+00:00"
+    },
+    {
+     "simbolo": "BNBUSDT",
+     "lado": "long",
+     "entrada": 436.28,
+     "stop": 417.7728,
+     "alvo": null,
+     "quantidade": 0.064,
+     "gasto_usdt": 27.9219,
+     "aberta_em": "2026-12-15T00:09:13+00:00"
+    },
+    {
+     "simbolo": "SOLUSDT",
+     "lado": "long",
+     "entrada": 55.87,
+     "stop": 53.6448,
+     "alvo": null,
+     "quantidade": 0.502,
+     "gasto_usdt": 28.0467,
+     "aberta_em": "2026-12-15T00:09:14+00:00"
+    },
+    {
+     "simbolo": "XRPUSDT",
+     "lado": "long",
+     "entrada": 0.7465,
+     "stop": 0.71616,
+     "alvo": null,
+     "quantidade": 37.5,
+     "gasto_usdt": 27.9937,
+     "aberta_em": "2026-12-15T00:09:16+00:00"
+    },
+    {
+     "simbolo": "DOGEUSDT",
+     "lado": "long",
+     "entrada": 0.04587,
+     "stop": 0.043968,
+     "alvo": null,
+     "quantidade": 87.0,
+     "gasto_usdt": 3.9907,
+     "aberta_em": "2026-12-15T00:09:17+00:00"
+    },
+    {
+     "simbolo": "SHIBUSDT",
+     "lado": "long",
+     "entrada": 3.15e-06,
+     "stop": 3.02e-06,
+     "alvo": null,
+     "quantidade": 8901587.0,
+     "gasto_usdt": 28.04,
+     "aberta_em": "2026-12-15T00:09:24+00:00"
     }
    ],
    "eventos": [
-    {
-     "quando": "2026-12-14T09:09:03",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] PEPEUSDT LONG desde 0.00000344 | agora 0.0000036 | +4.7%"
-    },
-    {
-     "quando": "2026-12-14T09:09:03",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] DOGSUSDT LONG desde 0.00002068 | agora 0.00002016 | -2.5%"
-    },
-    {
-     "quando": "2026-12-14T09:09:03",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] FLOKIUSDT LONG desde 0.00001419 | agora 0.00001408 | -0.8%"
-    },
-    {
-     "quando": "2026-12-14T13:08:40",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] ATOMUSDT LONG desde 0.977 | agora 0.992 | +1.5%"
-    },
-    {
-     "quando": "2026-12-14T13:08:43",
-     "acao": "ORDEM LONG",
-     "detalhe": "[veloz_4] NEARUSDT 11.7 NEAR (~28.70 USDT) @ ~2.453 | stop 2.35296 | saÃ­da por regra | risco ~1.15 USDT Ã—0.75 | orderId 503361"
-    },
-    {
-     "quando": "2026-12-14T13:08:46",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] PEPEUSDT LONG desde 0.00000344 | agora 0.0000036 | +4.7%"
-    },
-    {
-     "quando": "2026-12-14T13:08:49",
-     "acao": "ORDEM LONG",
-     "detalhe": "[veloz_4] WIFUSDT 258.01 WIF (~28.82 USDT) @ ~0.1117 | stop 0.106848 | saÃ­da por regra | risco ~1.15 USDT Ã—0.75 | orderId 168517"
-    },
-    {
-     "quando": "2026-12-14T13:08:49",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] DOGSUSDT LONG desde 0.00002068 | agora 0.00002021 | -2.3%"
-    },
-    {
-     "quando": "2026-12-14T13:08:49",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] FLOKIUSDT LONG desde 0.00001419 | agora 0.00001406 | -0.9%"
-    },
-    {
-     "quando": "2026-12-14T17:08:49",
-     "acao": "ORDEM LONG",
-     "detalhe": "[veloz_4] ADAUSDT 239.2 ADA (~28.85 USDT) @ ~0.1206 | stop 0.11568 | saÃ­da por regra | risco ~1.15 USDT Ã—0.75 | orderId 220062"
-    },
-    {
-     "quando": "2026-12-14T17:08:49",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] ATOMUSDT LONG desde 0.977 | agora 0.968 | -0.9%"
-    },
-    {
-     "quando": "2026-12-14T17:08:49",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] NEARUSDT LONG desde 2.453 | agora 2.377 | -3.1%"
-    },
-    {
-     "quando": "2026-12-14T17:08:51",
-     "acao": "MANTER",
-     "detalhe": "[veloz_4] PEPEUSDT LONG desde 0.00000344 | agora 0.00000357 | +3.8%"
-    },
     {
      "quando": "2026-12-14T17:08:51",
      "acao": "MANTER",
@@ -3584,13 +3724,78 @@
      "quando": "2026-12-14T17:08:53",
      "acao": "MANTER",
      "detalhe": "[veloz_4] FLOKIUSDT LONG desde 0.00001419 | agora 0.00001395 | -1.7%"
+    },
+    {
+     "quando": "2026-12-14T21:09:09",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_4] BTCUSDT 0.00061 BTC (~27.95 USDT) @ ~45815.94 | stop 43910.611 | saÃ­da por regra | risco ~1.12 USDT Ã—0.75 | orderId 4482104"
+    },
+    {
+     "quando": "2026-12-14T21:09:11",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_4] ETHUSDT 0.0202 ETH (~28.01 USDT) @ ~1386.73 | stop 1329.216 | saÃ­da por regra | risco ~1.12 USDT Ã—0.75 | orderId 2968480"
+    },
+    {
+     "quando": "2026-12-14T21:09:13",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_4] BNBUSDT 0.064 BNB (~27.92 USDT) @ ~436.28 | stop 417.7728 | saÃ­da por regra | risco ~1.12 USDT Ã—0.75 | orderId 2343003"
+    },
+    {
+     "quando": "2026-12-14T21:09:14",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_4] SOLUSDT 0.502 SOL (~28.05 USDT) @ ~55.87 | stop 53.6448 | saÃ­da por regra | risco ~1.12 USDT Ã—0.75 | orderId 875483"
+    },
+    {
+     "quando": "2026-12-14T21:09:16",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_4] XRPUSDT 37.5 XRP (~27.99 USDT) @ ~0.7465 | stop 0.71616 | saÃ­da por regra | risco ~1.12 USDT Ã—0.75 | orderId 746129"
+    },
+    {
+     "quando": "2026-12-14T21:09:16",
+     "acao": "MANTER",
+     "detalhe": "[veloz_4] ADAUSDT LONG desde 0.1206 | agora 0.1177 | -2.4%"
+    },
+    {
+     "quando": "2026-12-14T21:09:17",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_4] DOGEUSDT 87.0 DOGE (~3.99 USDT) @ ~0.04587 | stop 0.043968 | saÃ­da por regra | risco ~1.12 USDT Ã—0.75 | orderId 474217"
+    },
+    {
+     "quando": "2026-12-14T21:09:19",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_4] ATOMUSDT 29.35 ATOM @ ~0.94 â€” stop atingido (0.94) | P&L -1.12 USDT | orderId 95331"
+    },
+    {
+     "quando": "2026-12-14T21:09:21",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_4] NEARUSDT 11.7 NEAR @ ~2.297 â€” stop atingido (2.35) | P&L -2.02 USDT | orderId 513343"
+    },
+    {
+     "quando": "2026-12-14T21:09:22",
+     "acao": "MANTER",
+     "detalhe": "[veloz_4] PEPEUSDT LONG desde 0.00000344 | agora 0.0000035 | +1.7%"
+    },
+    {
+     "quando": "2026-12-14T21:09:24",
+     "acao": "ORDEM LONG",
+     "detalhe": "[veloz_4] SHIBUSDT 8901587.0 SHIB (~28.04 USDT) @ ~0.00000315 | stop 0.000003024 | saÃ­da por regra | risco ~1.12 USDT Ã—0.75 | orderId 31654"
+    },
+    {
+     "quando": "2026-12-14T21:09:25",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_4] WIFUSDT 258.01 WIF @ ~0.1056 â€” stop atingido (0.11) | P&L -1.68 USDT | orderId 172953"
+    },
+    {
+     "quando": "2026-12-14T21:09:27",
+     "acao": "FECHOU",
+     "detalhe": "[veloz_4] DOGSUSDT 297872.0 DOGS @ ~0.00001939 â€” stop atingido (0.00) | P&L -0.35 USDT | orderId 263567"
     }
    ],
    "ranking": 30
   }
  ],
  "aprendizado": {
-  "gerado_em": "2026-12-14T20:08:57+00:00",
+  "gerado_em": "2026-12-15T00:09:32+00:00",
   "politica": {
    "modo": "observar_e_diagnosticar",
    "mudancas_de_regras_aplicadas": 0,
@@ -3598,52 +3803,52 @@
    "amostra_minima_para_hipotese": 5
   },
   "resumo": {
-   "aberturas_registradas": 869,
-   "fechadas": 818,
-   "completas": 746,
+   "aberturas_registradas": 893,
+   "fechadas": 825,
+   "completas": 753,
    "legadas": 72,
    "fechamentos_duplicados": 56,
    "linhas_invalidas": 0,
-   "posicoes_abertas": 96,
-   "abertas_com_memoria": 96,
+   "posicoes_abertas": 113,
+   "abertas_com_memoria": 113,
    "abertas_legadas_sem_memoria": 0,
    "metricas": {
-    "trades": 818,
+    "trades": 825,
     "vitorias": 209,
-    "derrotas": 609,
-    "taxa_acerto_pct": 25.55,
-    "pnl_total_usdt": -940.8128,
+    "derrotas": 616,
+    "taxa_acerto_pct": 25.33,
+    "pnl_total_usdt": -948.8105,
     "expectativa_media_usdt": -1.1501,
-    "profit_factor": 0.2032,
-    "mfe_medio_pct": 3.1702,
-    "mae_medio_pct": -7.9459,
+    "profit_factor": 0.2018,
+    "mfe_medio_pct": 3.1582,
+    "mae_medio_pct": -7.9336,
     "duracao_mediana_horas": 36.009
    }
   },
   "pos_saida": {
-   "trades_rastreados": 813,
-   "avaliacoes": 2418,
+   "trades_rastreados": 818,
+   "avaliacoes": 2426,
    "por_horizonte": [
     {
      "horizonte_barras": 1,
-     "avaliacoes": 813,
-     "mediana_retorno_desde_saida_pct": 0.205,
-     "pct_acima_saida": 55.35,
-     "pct_recuperou_entrada": 37.27
+     "avaliacoes": 818,
+     "mediana_retorno_desde_saida_pct": 0.1969,
+     "pct_acima_saida": 55.01,
+     "pct_recuperou_entrada": 36.92
     },
     {
      "horizonte_barras": 3,
-     "avaliacoes": 806,
-     "mediana_retorno_desde_saida_pct": 0.0042,
-     "pct_acima_saida": 50.0,
-     "pct_recuperou_entrada": 43.42
+     "avaliacoes": 809,
+     "mediana_retorno_desde_saida_pct": 0.0,
+     "pct_acima_saida": 49.81,
+     "pct_recuperou_entrada": 43.14
     },
     {
      "horizonte_barras": 7,
      "avaliacoes": 799,
      "mediana_retorno_desde_saida_pct": -1.8349,
      "pct_acima_saida": 36.42,
-     "pct_recuperou_entrada": 45.93
+     "pct_recuperou_entrada": 45.81
     }
    ],
    "linhas_invalidas": 0
@@ -3655,8 +3860,8 @@
      "origem": "veloz",
      "regime_entrada": "queda"
     },
-    "amostra": 313,
-    "evidencia": "A combinação veloz + queda acumula -263.29 USDT em 313 trades.",
+    "amostra": 320,
+    "evidencia": "A combinação veloz + queda acumula -271.28 USDT em 320 trades.",
     "hipotese_para_teste": "Comparar essa combinação com outros períodos e regimes em validação walk-forward. Não reduzir exposição ao vivo apenas por este recorte.",
     "status": "exploratoria",
     "aplicacao_automatica": false
@@ -3705,8 +3910,8 @@
      "agente": "veloz_3",
      "agente_nome": "Veloz (4h) Momentum 4h"
     },
-    "amostra": 78,
-    "evidencia": "49 de 78 saídas foram por stop; P&L somado de -98.83 USDT.",
+    "amostra": 79,
+    "evidencia": "50 de 79 saídas foram por stop; P&L somado de -99.73 USDT.",
     "hipotese_para_teste": "Comparar distância do stop, volatilidade e regimes em backtest fora da amostra. Isso ainda não prova que o stop esteja curto ou longo demais.",
     "status": "exploratoria",
     "aplicacao_automatica": false
@@ -3765,8 +3970,8 @@
      "agente": "veloz_5",
      "agente_nome": "Veloz (4h) Tendência 4h"
     },
-    "amostra": 56,
-    "evidencia": "44 de 56 saídas foram por stop; P&L somado de -41.87 USDT.",
+    "amostra": 58,
+    "evidencia": "46 de 58 saídas foram por stop; P&L somado de -43.80 USDT.",
     "hipotese_para_teste": "Comparar distância do stop, volatilidade e regimes em backtest fora da amostra. Isso ainda não prova que o stop esteja curto ou longo demais.",
     "status": "exploratoria",
     "aplicacao_automatica": false
@@ -3901,8 +4106,8 @@
      "agente": "veloz_4",
      "agente_nome": "Veloz (4h) Grid 4h"
     },
-    "amostra": 34,
-    "evidencia": "34 operações chegaram a +2% de excursão favorável e terminaram negativas.",
+    "amostra": 36,
+    "evidencia": "36 operações chegaram a +2% de excursão favorável e terminaram negativas.",
     "hipotese_para_teste": "Testar separadamente regras de proteção de lucro e saída. A excursão por candle não revela a sequência intrabar, portanto não autoriza ajuste automático.",
     "status": "exploratoria",
     "aplicacao_automatica": false
@@ -4248,70 +4453,70 @@
     "aplicacao_automatica": false
    },
    {
-    "tipo": "saida_protetora",
-    "escopo": {
-     "agente": "reversao_1",
-     "agente_nome": "Reversão à Média Cirúrgica",
-     "tipo_saida": "regra",
-     "horizonte_barras": 3
-    },
-    "amostra": 7,
-    "evidencia": "6 de 7 operações fecharam abaixo do preço de saída após 3 candles; mediana de -4.60%.",
-    "hipotese_para_teste": "Confirmar em dados fora da amostra se a saída ajudou a limitar perdas. Não aumentar risco nem preservar uma regra apenas por este recorte.",
-    "status": "exploratoria",
-    "aplicacao_automatica": false
-   },
-   {
-    "tipo": "saida_protetora",
-    "escopo": {
-     "agente": "reversao_1",
-     "agente_nome": "Reversão à Média Cirúrgica",
-     "tipo_saida": "regra",
-     "horizonte_barras": 7
-    },
-    "amostra": 7,
-    "evidencia": "7 de 7 operações fecharam abaixo do preço de saída após 7 candles; mediana de -17.87%.",
-    "hipotese_para_teste": "Confirmar em dados fora da amostra se a saída ajudou a limitar perdas. Não aumentar risco nem preservar uma regra apenas por este recorte.",
-    "status": "exploratoria",
-    "aplicacao_automatica": false
-   },
-   {
-    "tipo": "saida_protetora",
-    "escopo": {
-     "agente": "reversao_2",
-     "agente_nome": "Reversão à Média Clássica",
-     "tipo_saida": "regra",
-     "horizonte_barras": 3
-    },
-    "amostra": 7,
-    "evidencia": "6 de 7 operações fecharam abaixo do preço de saída após 3 candles; mediana de -4.60%.",
-    "hipotese_para_teste": "Confirmar em dados fora da amostra se a saída ajudou a limitar perdas. Não aumentar risco nem preservar uma regra apenas por este recorte.",
-    "status": "exploratoria",
-    "aplicacao_automatica": false
-   },
-   {
-    "tipo": "saida_protetora",
-    "escopo": {
-     "agente": "reversao_2",
-     "agente_nome": "Reversão à Média Clássica",
-     "tipo_saida": "regra",
-     "horizonte_barras": 7
-    },
-    "amostra": 7,
-    "evidencia": "7 de 7 operações fecharam abaixo do preço de saída após 7 candles; mediana de -17.87%.",
-    "hipotese_para_teste": "Confirmar em dados fora da amostra se a saída ajudou a limitar perdas. Não aumentar risco nem preservar uma regra apenas por este recorte.",
-    "status": "exploratoria",
-    "aplicacao_automatica": false
-   },
-   {
     "tipo": "lucro_devolvido",
     "escopo": {
      "agente": "veloz_5",
      "agente_nome": "Veloz (4h) Tendência 4h"
     },
-    "amostra": 6,
-    "evidencia": "6 operações chegaram a +2% de excursão favorável e terminaram negativas.",
+    "amostra": 7,
+    "evidencia": "7 operações chegaram a +2% de excursão favorável e terminaram negativas.",
     "hipotese_para_teste": "Testar separadamente regras de proteção de lucro e saída. A excursão por candle não revela a sequência intrabar, portanto não autoriza ajuste automático.",
+    "status": "exploratoria",
+    "aplicacao_automatica": false
+   },
+   {
+    "tipo": "saida_protetora",
+    "escopo": {
+     "agente": "reversao_1",
+     "agente_nome": "Reversão à Média Cirúrgica",
+     "tipo_saida": "regra",
+     "horizonte_barras": 3
+    },
+    "amostra": 7,
+    "evidencia": "6 de 7 operações fecharam abaixo do preço de saída após 3 candles; mediana de -4.60%.",
+    "hipotese_para_teste": "Confirmar em dados fora da amostra se a saída ajudou a limitar perdas. Não aumentar risco nem preservar uma regra apenas por este recorte.",
+    "status": "exploratoria",
+    "aplicacao_automatica": false
+   },
+   {
+    "tipo": "saida_protetora",
+    "escopo": {
+     "agente": "reversao_1",
+     "agente_nome": "Reversão à Média Cirúrgica",
+     "tipo_saida": "regra",
+     "horizonte_barras": 7
+    },
+    "amostra": 7,
+    "evidencia": "7 de 7 operações fecharam abaixo do preço de saída após 7 candles; mediana de -17.87%.",
+    "hipotese_para_teste": "Confirmar em dados fora da amostra se a saída ajudou a limitar perdas. Não aumentar risco nem preservar uma regra apenas por este recorte.",
+    "status": "exploratoria",
+    "aplicacao_automatica": false
+   },
+   {
+    "tipo": "saida_protetora",
+    "escopo": {
+     "agente": "reversao_2",
+     "agente_nome": "Reversão à Média Clássica",
+     "tipo_saida": "regra",
+     "horizonte_barras": 3
+    },
+    "amostra": 7,
+    "evidencia": "6 de 7 operações fecharam abaixo do preço de saída após 3 candles; mediana de -4.60%.",
+    "hipotese_para_teste": "Confirmar em dados fora da amostra se a saída ajudou a limitar perdas. Não aumentar risco nem preservar uma regra apenas por este recorte.",
+    "status": "exploratoria",
+    "aplicacao_automatica": false
+   },
+   {
+    "tipo": "saida_protetora",
+    "escopo": {
+     "agente": "reversao_2",
+     "agente_nome": "Reversão à Média Clássica",
+     "tipo_saida": "regra",
+     "horizonte_barras": 7
+    },
+    "amostra": 7,
+    "evidencia": "7 de 7 operações fecharam abaixo do preço de saída após 7 candles; mediana de -17.87%.",
+    "hipotese_para_teste": "Confirmar em dados fora da amostra se a saída ajudou a limitar perdas. Não aumentar risco nem preservar uma regra apenas por este recorte.",
     "status": "exploratoria",
     "aplicacao_automatica": false
    },
@@ -5128,29 +5333,29 @@
     "mae_medio_pct": -6.1681,
     "duracao_mediana_horas": 36.0,
     "pos_saida": {
-     "trades_rastreados": 106,
-     "avaliacoes": 317,
+     "trades_rastreados": 107,
+     "avaliacoes": 318,
      "por_horizonte": [
       {
        "horizonte_barras": 1,
-       "avaliacoes": 106,
-       "mediana_retorno_desde_saida_pct": -0.0975,
-       "pct_acima_saida": 46.23,
-       "pct_recuperou_entrada": 57.55
+       "avaliacoes": 107,
+       "mediana_retorno_desde_saida_pct": -0.1109,
+       "pct_acima_saida": 45.79,
+       "pct_recuperou_entrada": 56.07
       },
       {
        "horizonte_barras": 3,
        "avaliacoes": 106,
        "mediana_retorno_desde_saida_pct": -0.1536,
        "pct_acima_saida": 45.28,
-       "pct_recuperou_entrada": 63.21
+       "pct_recuperou_entrada": 62.26
       },
       {
        "horizonte_barras": 7,
        "avaliacoes": 105,
        "mediana_retorno_desde_saida_pct": 0.2849,
        "pct_acima_saida": 53.33,
-       "pct_recuperou_entrada": 66.67
+       "pct_recuperou_entrada": 65.71
       }
      ]
     },
@@ -5382,6 +5587,87 @@
       "amostra": 7,
       "evidencia": "7 de 7 operações fecharam abaixo do preço de saída após 7 candles; mediana de -17.87%.",
       "hipotese_para_teste": "Confirmar em dados fora da amostra se a saída ajudou a limitar perdas. Não aumentar risco nem preservar uma regra apenas por este recorte.",
+      "status": "exploratoria",
+      "aplicacao_automatica": false
+     }
+    ]
+   },
+   "veloz_2": {
+    "agente": "veloz_2",
+    "agente_nome": "Veloz (4h) Rompimento 4h",
+    "trades": 19,
+    "vitorias": 1,
+    "derrotas": 18,
+    "taxa_acerto_pct": 5.26,
+    "pnl_total_usdt": -27.7995,
+    "expectativa_media_usdt": -1.4631,
+    "profit_factor": 0.0178,
+    "mfe_medio_pct": 1.8167,
+    "mae_medio_pct": -6.6688,
+    "duracao_mediana_horas": 23.999,
+    "pos_saida": {
+     "trades_rastreados": 19,
+     "avaliacoes": 57,
+     "por_horizonte": [
+      {
+       "horizonte_barras": 1,
+       "avaliacoes": 19,
+       "mediana_retorno_desde_saida_pct": 0.3221,
+       "pct_acima_saida": 68.42,
+       "pct_recuperou_entrada": 10.53
+      },
+      {
+       "horizonte_barras": 3,
+       "avaliacoes": 19,
+       "mediana_retorno_desde_saida_pct": -0.3463,
+       "pct_acima_saida": 47.37,
+       "pct_recuperou_entrada": 10.53
+      },
+      {
+       "horizonte_barras": 7,
+       "avaliacoes": 19,
+       "mediana_retorno_desde_saida_pct": -1.7027,
+       "pct_acima_saida": 36.84,
+       "pct_recuperou_entrada": 15.79
+      }
+     ]
+    },
+    "hipoteses": [
+     {
+      "tipo": "concentracao_de_stops",
+      "escopo": {
+       "agente": "veloz_2",
+       "agente_nome": "Veloz (4h) Rompimento 4h"
+      },
+      "amostra": 19,
+      "evidencia": "19 de 19 saídas foram por stop; P&L somado de -27.80 USDT.",
+      "hipotese_para_teste": "Comparar distância do stop, volatilidade e regimes em backtest fora da amostra. Isso ainda não prova que o stop esteja curto ou longo demais.",
+      "status": "exploratoria",
+      "aplicacao_automatica": false
+     },
+     {
+      "tipo": "saida_protetora",
+      "escopo": {
+       "agente": "veloz_2",
+       "agente_nome": "Veloz (4h) Rompimento 4h",
+       "tipo_saida": "stop",
+       "horizonte_barras": 7
+      },
+      "amostra": 19,
+      "evidencia": "12 de 19 operações fecharam abaixo do preço de saída após 7 candles; mediana de -1.70%.",
+      "hipotese_para_teste": "Confirmar em dados fora da amostra se a saída ajudou a limitar perdas. Não aumentar risco nem preservar uma regra apenas por este recorte.",
+      "status": "exploratoria",
+      "aplicacao_automatica": false
+     },
+     {
+      "tipo": "lucro_devolvido",
+      "escopo": {
+       "agente": "veloz_2",
+       "agente_nome": "Veloz (4h) Rompimento 4h"
+      },
+      "amostra": 5,
+      "evidencia": "5 operações chegaram a +2% de excursão favorável e terminaram negativas.",
+      "hipotese_para_teste": "Testar separadamente regras de proteção de lucro e saída. A excursão por candle não revela a sequência intrabar, portanto não autoriza ajuste automático.",
       "status": "exploratoria",
       "aplicacao_automatica": false
      }
@@ -5756,87 +6042,6 @@
      }
     ]
    },
-   "veloz_2": {
-    "agente": "veloz_2",
-    "agente_nome": "Veloz (4h) Rompimento 4h",
-    "trades": 19,
-    "vitorias": 1,
-    "derrotas": 18,
-    "taxa_acerto_pct": 5.26,
-    "pnl_total_usdt": -27.7995,
-    "expectativa_media_usdt": -1.4631,
-    "profit_factor": 0.0178,
-    "mfe_medio_pct": 1.8167,
-    "mae_medio_pct": -6.6688,
-    "duracao_mediana_horas": 23.999,
-    "pos_saida": {
-     "trades_rastreados": 19,
-     "avaliacoes": 57,
-     "por_horizonte": [
-      {
-       "horizonte_barras": 1,
-       "avaliacoes": 19,
-       "mediana_retorno_desde_saida_pct": 0.3221,
-       "pct_acima_saida": 68.42,
-       "pct_recuperou_entrada": 10.53
-      },
-      {
-       "horizonte_barras": 3,
-       "avaliacoes": 19,
-       "mediana_retorno_desde_saida_pct": -0.3463,
-       "pct_acima_saida": 47.37,
-       "pct_recuperou_entrada": 10.53
-      },
-      {
-       "horizonte_barras": 7,
-       "avaliacoes": 19,
-       "mediana_retorno_desde_saida_pct": -1.7027,
-       "pct_acima_saida": 36.84,
-       "pct_recuperou_entrada": 15.79
-      }
-     ]
-    },
-    "hipoteses": [
-     {
-      "tipo": "concentracao_de_stops",
-      "escopo": {
-       "agente": "veloz_2",
-       "agente_nome": "Veloz (4h) Rompimento 4h"
-      },
-      "amostra": 19,
-      "evidencia": "19 de 19 saídas foram por stop; P&L somado de -27.80 USDT.",
-      "hipotese_para_teste": "Comparar distância do stop, volatilidade e regimes em backtest fora da amostra. Isso ainda não prova que o stop esteja curto ou longo demais.",
-      "status": "exploratoria",
-      "aplicacao_automatica": false
-     },
-     {
-      "tipo": "saida_protetora",
-      "escopo": {
-       "agente": "veloz_2",
-       "agente_nome": "Veloz (4h) Rompimento 4h",
-       "tipo_saida": "stop",
-       "horizonte_barras": 7
-      },
-      "amostra": 19,
-      "evidencia": "12 de 19 operações fecharam abaixo do preço de saída após 7 candles; mediana de -1.70%.",
-      "hipotese_para_teste": "Confirmar em dados fora da amostra se a saída ajudou a limitar perdas. Não aumentar risco nem preservar uma regra apenas por este recorte.",
-      "status": "exploratoria",
-      "aplicacao_automatica": false
-     },
-     {
-      "tipo": "lucro_devolvido",
-      "escopo": {
-       "agente": "veloz_2",
-       "agente_nome": "Veloz (4h) Rompimento 4h"
-      },
-      "amostra": 5,
-      "evidencia": "5 operações chegaram a +2% de excursão favorável e terminaram negativas.",
-      "hipotese_para_teste": "Testar separadamente regras de proteção de lucro e saída. A excursão por candle não revela a sequência intrabar, portanto não autoriza ajuste automático.",
-      "status": "exploratoria",
-      "aplicacao_automatica": false
-     }
-    ]
-   },
    "reversao_1": {
     "agente": "reversao_1",
     "agente_nome": "Reversão à Média Cirúrgica",
@@ -6017,60 +6222,18 @@
      }
     ]
    },
-   "rompimento_3": {
-    "agente": "rompimento_3",
-    "agente_nome": "Rompimento Sniper",
-    "trades": 2,
-    "vitorias": 0,
-    "derrotas": 2,
-    "taxa_acerto_pct": 0.0,
-    "pnl_total_usdt": -3.5498,
-    "expectativa_media_usdt": -1.7749,
-    "profit_factor": 0.0,
-    "mfe_medio_pct": 3.7967,
-    "mae_medio_pct": -6.985,
-    "duracao_mediana_horas": 24.006,
-    "pos_saida": {
-     "trades_rastreados": 2,
-     "avaliacoes": 6,
-     "por_horizonte": [
-      {
-       "horizonte_barras": 1,
-       "avaliacoes": 2,
-       "mediana_retorno_desde_saida_pct": -3.0635,
-       "pct_acima_saida": 50.0,
-       "pct_recuperou_entrada": 0.0
-      },
-      {
-       "horizonte_barras": 3,
-       "avaliacoes": 2,
-       "mediana_retorno_desde_saida_pct": -0.06,
-       "pct_acima_saida": 50.0,
-       "pct_recuperou_entrada": 0.0
-      },
-      {
-       "horizonte_barras": 7,
-       "avaliacoes": 2,
-       "mediana_retorno_desde_saida_pct": -1.8823,
-       "pct_acima_saida": 0.0,
-       "pct_recuperou_entrada": 0.0
-      }
-     ]
-    },
-    "hipoteses": []
-   },
    "veloz_4": {
     "agente": "veloz_4",
     "agente_nome": "Veloz (4h) Grid 4h",
-    "trades": 204,
+    "trades": 208,
     "vitorias": 82,
-    "derrotas": 122,
-    "taxa_acerto_pct": 40.2,
-    "pnl_total_usdt": -124.6684,
-    "expectativa_media_usdt": -0.6111,
-    "profit_factor": 0.4156,
-    "mfe_medio_pct": 2.5013,
-    "mae_medio_pct": -4.3568,
+    "derrotas": 126,
+    "taxa_acerto_pct": 39.42,
+    "pnl_total_usdt": -129.8293,
+    "expectativa_media_usdt": -0.6242,
+    "profit_factor": 0.4058,
+    "mfe_medio_pct": 2.4954,
+    "mae_medio_pct": -4.4021,
     "duracao_mediana_horas": 18.019,
     "pos_saida": {
      "trades_rastreados": 204,
@@ -6120,44 +6283,86 @@
        "agente": "veloz_4",
        "agente_nome": "Veloz (4h) Grid 4h"
       },
-      "amostra": 34,
-      "evidencia": "34 operações chegaram a +2% de excursão favorável e terminaram negativas.",
+      "amostra": 36,
+      "evidencia": "36 operações chegaram a +2% de excursão favorável e terminaram negativas.",
       "hipotese_para_teste": "Testar separadamente regras de proteção de lucro e saída. A excursão por candle não revela a sequência intrabar, portanto não autoriza ajuste automático.",
       "status": "exploratoria",
       "aplicacao_automatica": false
      }
     ]
    },
-   "veloz_3": {
-    "agente": "veloz_3",
-    "agente_nome": "Veloz (4h) Momentum 4h",
-    "trades": 78,
-    "vitorias": 4,
-    "derrotas": 74,
-    "taxa_acerto_pct": 5.13,
-    "pnl_total_usdt": -98.8266,
-    "expectativa_media_usdt": -1.267,
-    "profit_factor": 0.0637,
-    "mfe_medio_pct": 2.1335,
-    "mae_medio_pct": -4.7777,
-    "duracao_mediana_horas": 27.999,
+   "rompimento_3": {
+    "agente": "rompimento_3",
+    "agente_nome": "Rompimento Sniper",
+    "trades": 2,
+    "vitorias": 0,
+    "derrotas": 2,
+    "taxa_acerto_pct": 0.0,
+    "pnl_total_usdt": -3.5498,
+    "expectativa_media_usdt": -1.7749,
+    "profit_factor": 0.0,
+    "mfe_medio_pct": 3.7967,
+    "mae_medio_pct": -6.985,
+    "duracao_mediana_horas": 24.006,
     "pos_saida": {
-     "trades_rastreados": 75,
-     "avaliacoes": 216,
+     "trades_rastreados": 2,
+     "avaliacoes": 6,
      "por_horizonte": [
       {
        "horizonte_barras": 1,
-       "avaliacoes": 75,
-       "mediana_retorno_desde_saida_pct": 0.1629,
-       "pct_acima_saida": 58.67,
-       "pct_recuperou_entrada": 17.33
+       "avaliacoes": 2,
+       "mediana_retorno_desde_saida_pct": -3.0635,
+       "pct_acima_saida": 50.0,
+       "pct_recuperou_entrada": 0.0
       },
       {
        "horizonte_barras": 3,
-       "avaliacoes": 71,
-       "mediana_retorno_desde_saida_pct": -0.1874,
-       "pct_acima_saida": 47.89,
-       "pct_recuperou_entrada": 26.76
+       "avaliacoes": 2,
+       "mediana_retorno_desde_saida_pct": -0.06,
+       "pct_acima_saida": 50.0,
+       "pct_recuperou_entrada": 0.0
+      },
+      {
+       "horizonte_barras": 7,
+       "avaliacoes": 2,
+       "mediana_retorno_desde_saida_pct": -1.8823,
+       "pct_acima_saida": 0.0,
+       "pct_recuperou_entrada": 0.0
+      }
+     ]
+    },
+    "hipoteses": []
+   },
+   "veloz_3": {
+    "agente": "veloz_3",
+    "agente_nome": "Veloz (4h) Momentum 4h",
+    "trades": 79,
+    "vitorias": 4,
+    "derrotas": 75,
+    "taxa_acerto_pct": 5.06,
+    "pnl_total_usdt": -99.7333,
+    "expectativa_media_usdt": -1.2624,
+    "profit_factor": 0.0631,
+    "mfe_medio_pct": 2.1255,
+    "mae_medio_pct": -4.8064,
+    "duracao_mediana_horas": 28.0,
+    "pos_saida": {
+     "trades_rastreados": 78,
+     "avaliacoes": 222,
+     "por_horizonte": [
+      {
+       "horizonte_barras": 1,
+       "avaliacoes": 78,
+       "mediana_retorno_desde_saida_pct": 0.1459,
+       "pct_acima_saida": 56.41,
+       "pct_recuperou_entrada": 16.67
+      },
+      {
+       "horizonte_barras": 3,
+       "avaliacoes": 74,
+       "mediana_retorno_desde_saida_pct": -0.2687,
+       "pct_acima_saida": 45.95,
+       "pct_recuperou_entrada": 25.68
       },
       {
        "horizonte_barras": 7,
@@ -6175,8 +6380,8 @@
        "agente": "veloz_3",
        "agente_nome": "Veloz (4h) Momentum 4h"
       },
-      "amostra": 78,
-      "evidencia": "49 de 78 saídas foram por stop; P&L somado de -98.83 USDT.",
+      "amostra": 79,
+      "evidencia": "50 de 79 saídas foram por stop; P&L somado de -99.73 USDT.",
       "hipotese_para_teste": "Comparar distância do stop, volatilidade e regimes em backtest fora da amostra. Isso ainda não prova que o stop esteja curto ou longo demais.",
       "status": "exploratoria",
       "aplicacao_automatica": false
@@ -6198,26 +6403,26 @@
    "veloz_5": {
     "agente": "veloz_5",
     "agente_nome": "Veloz (4h) Tendência 4h",
-    "trades": 56,
+    "trades": 58,
     "vitorias": 9,
-    "derrotas": 47,
-    "taxa_acerto_pct": 16.07,
-    "pnl_total_usdt": -41.866,
-    "expectativa_media_usdt": -0.7476,
-    "profit_factor": 0.1314,
-    "mfe_medio_pct": 1.4914,
-    "mae_medio_pct": -4.124,
-    "duracao_mediana_horas": 20.01,
+    "derrotas": 49,
+    "taxa_acerto_pct": 15.52,
+    "pnl_total_usdt": -43.7961,
+    "expectativa_media_usdt": -0.7551,
+    "profit_factor": 0.1264,
+    "mfe_medio_pct": 1.4892,
+    "mae_medio_pct": -4.202,
+    "duracao_mediana_horas": 20.011,
     "pos_saida": {
-     "trades_rastreados": 55,
-     "avaliacoes": 162,
+     "trades_rastreados": 56,
+     "avaliacoes": 163,
      "por_horizonte": [
       {
        "horizonte_barras": 1,
-       "avaliacoes": 55,
-       "mediana_retorno_desde_saida_pct": 0.1547,
-       "pct_acima_saida": 63.64,
-       "pct_recuperou_entrada": 30.91
+       "avaliacoes": 56,
+       "mediana_retorno_desde_saida_pct": 0.1475,
+       "pct_acima_saida": 62.5,
+       "pct_recuperou_entrada": 30.36
       },
       {
        "horizonte_barras": 3,
@@ -6242,8 +6447,8 @@
        "agente": "veloz_5",
        "agente_nome": "Veloz (4h) Tendência 4h"
       },
-      "amostra": 56,
-      "evidencia": "44 de 56 saídas foram por stop; P&L somado de -41.87 USDT.",
+      "amostra": 58,
+      "evidencia": "46 de 58 saídas foram por stop; P&L somado de -43.80 USDT.",
       "hipotese_para_teste": "Comparar distância do stop, volatilidade e regimes em backtest fora da amostra. Isso ainda não prova que o stop esteja curto ou longo demais.",
       "status": "exploratoria",
       "aplicacao_automatica": false
@@ -6310,8 +6515,8 @@
        "agente": "veloz_5",
        "agente_nome": "Veloz (4h) Tendência 4h"
       },
-      "amostra": 6,
-      "evidencia": "6 operações chegaram a +2% de excursão favorável e terminaram negativas.",
+      "amostra": 7,
+      "evidencia": "7 operações chegaram a +2% de excursão favorável e terminaram negativas.",
       "hipotese_para_teste": "Testar separadamente regras de proteção de lucro e saída. A excursão por candle não revela a sequência intrabar, portanto não autoriza ajuste automático.",
       "status": "exploratoria",
       "aplicacao_automatica": false
@@ -6349,7 +6554,7 @@
     "inicial_usdt": 1200.0,
     "equity_usdt": 1200.0,
     "retorno_pct": 0.0,
-    "capturado_em": "2026-12-14T20:08:56+00:00",
+    "capturado_em": "2026-12-15T00:09:31+00:00",
     "agentes": 3,
     "pnl_realizado_usdt": 0.0,
     "aberturas": 0,
@@ -6358,8 +6563,8 @@
     "posicoes_abertas": 0,
     "fundo": {
      "inicial_usdt": 12500.0,
-     "equity_usdt": 12050.35,
-     "retorno_pct": -3.5972
+     "equity_usdt": 11993.23,
+     "retorno_pct": -4.0542
     }
    },
    "delta": {
@@ -6368,7 +6573,7 @@
     "pnl_realizado_usdt": 32.81,
     "aberturas": -47,
     "posicoes_abertas": -7,
-    "fundo_retorno_pp": -2.6592
+    "fundo_retorno_pp": -3.1162
    }
   }
  }
